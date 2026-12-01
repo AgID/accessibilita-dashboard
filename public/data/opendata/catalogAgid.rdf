@@ -1,489 +1,777 @@
 <?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:dcat="http://www.w3.org/ns/dcat#"
+         xmlns:dct="http://purl.org/dc/terms/"
+         xmlns:dcatapit="http://dati.gov.it/onto/dcatapit#"
+         xmlns:dcatap="http://data.europa.eu/r5r/"
+         xmlns:foaf="http://xmlns.com/foaf/0.1/"
+         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+         xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
 
-  <rdf:RDF xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:locn="http://www.w3.org/ns/locn#" xmlns:hydra="http://www.w3.org/ns/hydra/core#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcatapit="http://dati.gov.it/onto/dcatapit#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:gsp="http://www.opengis.net/ont/geosparql#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
-
-
-<dcatapit:Catalog rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata">
-  <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Catalog"/>
-  <dct:title>AGID - Monitoraggio accessiblita delle PA</dct:title>
-  <dct:publisher>
-    <dcatapit:Agent rdf:about="agid">
-      <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-      <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-      <dct:identifier>agid</dct:identifier>
-      <foaf:name>AGID - Iniziative Piano Nazionale di Ripresa e Resilienza - DXC</foaf:name>
-    </dcatapit:Agent>
-  </dct:publisher>
-  <dct:description>Il sito espone un primo set di dati relativi all'accessibilità digitale della pubblica amministrazione.</dct:description>
-  <dct:language>it</dct:language>
-  <foaf:homepage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#"/>
-  <dcat:themeTaxonomy>
-    <skos:ConceptScheme rdf:about="http://publications.europa.eu/resource/authority/data-theme">
-      <dct:title>Data Theme Vocabulary</dct:title>
-    </skos:ConceptScheme>
-  </dcat:themeTaxonomy>
-  <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
-  <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-30</dct:issued>
-  <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-  <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dati-prodotti-dal-monitoraggio-automatizzato-dell'accessibilita"/>
-  <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente"/>
-  <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita"/>
-  <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita"/>
-  <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita"/>
+  <!-- Catalogo -->
+  <dcatapit:Catalog rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Catalog"/>
+    <dct:title xml:lang="it">AgID - Monitoraggio dell'accessibilità delle PA</dct:title>
+    <dct:title xml:lang="en">AgID - Accessibility monitoring of Public Administrations</dct:title>
+    <dct:description xml:lang="it">Dati aperti relativi al monitoraggio che AgID svolge sul livello di accessibilità dei siti web delle Pubbliche Amministrazioni italiane.</dct:description>
+    <dct:description xml:lang="en">Open data on the monitoring that AgID carries out on the level of accessibility of websites of Italian Public Administrations.</dct:description>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <foaf:homepage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dcat:themeTaxonomy rdf:resource="http://publications.europa.eu/resource/authority/data-theme"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-30</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente"/>
   </dcatapit:Catalog>
-  <skos:Concept rdf:about="http://publications.europa.eu/resource/authority/data-theme/GOVE">
-    <skos:prefLabel>Governo e settore pubblico</skos:prefLabel>
+
+  <!-- Soggetto: editore e titolare (codice IPA agid) -->
+  <dcatapit:Agent rdf:about="https://www.agid.gov.it/">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+    <dct:identifier>agid</dct:identifier>
+    <foaf:name xml:lang="it">Agenzia per l'Italia Digitale</foaf:name>
+    <dct:type rdf:resource="http://purl.org/adms/publishertype/NationalAuthority"/>
+  </dcatapit:Agent>
+
+  <!-- Punto di contatto -->
+  <dcatapit:Organization rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto">
+    <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Organization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Kind"/>
+    <vcard:fn>Agenzia per l'Italia Digitale - Monitoraggio accessibilità</vcard:fn>
+    <vcard:hasEmail rdf:resource="mailto:segreteriadg@agid.gov.it"/>
+    <vcard:hasTelephone>
+      <vcard:TelephoneType>
+        <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Voice"/>
+        <vcard:value>+39 06 852641</vcard:value>
+      </vcard:TelephoneType>
+    </vcard:hasTelephone>
+    <vcard:hasURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
+  </dcatapit:Organization>
+
+  <!-- Licenza -->
+  <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
+    <rdf:type rdf:resource="http://purl.org/dc/terms/LicenseDocument"/>
+    <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
+    <foaf:name xml:lang="it">Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
+    <dct:identifier>CC-BY-4.0</dct:identifier>
+  </dcatapit:LicenseDocument>
+
+  <!-- Sottotema EuroVoc -->
+  <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
+    <skos:prefLabel xml:lang="it">potere esecutivo e amministrazione pubblica</skos:prefLabel>
   </skos:Concept>
-  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dati-prodotti-dal-monitoraggio-automatizzato-dell'accessibilita">
+
+  <!-- Dataset: Monitoraggio semplificato -->
+  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
-    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:identifier>agid:monitoraggio-semplificato</dct:identifier>
+    <dct:title xml:lang="it">Monitoraggio semplificato</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
-    <dct:license/>
-    <dct:title>Dati prodotti dal monitoraggio automatizzato dell'accessibilita</dct:title>
-    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
-    <dct:description>Distribuzione dei siti monitorati raggruppati nei 5 valori della Nomenclatura delle Unita territoriali per le Statistiche dell'Italia (NUTS) usati per fini statistici a livello dell'Unione Europea (Eurostat).</dct:description>
-    <dct:identifier>agid:dati-prodotti-dal-monitoraggio-automatizzato-dell'accessibilita</dct:identifier>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/QUARTERLY"/>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dct:rightsHolder>
-      <dcatapit:Agent rdf:about="agid">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:rightsHolder>
-    <dct:publisher>
-      <dcatapit:Agent rdf:nodeID="Nd117aa7f2e7b47fb9481d4a8aca59c7d">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:publisher>
-    <dct:subject>
-      <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
-        <rdf:type rdf:resource="http://dati.gov.it/onto/dcatapit#subTheme"/>
-        <skos:prefLabel xml:lang="it">0436 potere esecutivo e amministrazione pubblica</skos:prefLabel>
-      </skos:Concept>
-    </dct:subject>
-    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</dct:issued>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dcat:keyword>Monitoraggio</dcat:keyword>
-    <dcat:keyword>accessibilita</dcat:keyword>
-    <dcat:keyword>regione</dcat:keyword>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dati-prodotti-dal-monitoraggio-automatizzato-dell'accessibilita/json11"/>
-  </dcatapit:Dataset>
-  <skos:Concept rdf:about="http://publications.europa.eu/resource/authority/data-theme/GOVE">
-    <skos:prefLabel>Governo e settore pubblico</skos:prefLabel>
-  </skos:Concept>
-  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente">
-    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
-    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
-    <dct:license/>
-    <dct:title>Gli errori di accessibilita identificabili automaticamente</dct:title>
-    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
-    <dct:description>Distribuzione degli errori relativa ad ognuno dei criteri di successo valutati con il sistema automatizzato.</dct:description>
-    <dct:identifier>agid:gli-errori-di-accessibilita-identificabili-automaticamente</dct:identifier>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/QUARTERLY"/>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dct:rightsHolder>
-      <dcatapit:Agent rdf:about="agid">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:rightsHolder>
-    <dct:publisher>
-      <dcatapit:Agent rdf:nodeID="Nd117aa7f2e7b47fb9481d4a8aca59c7d">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:publisher>
-    <dct:subject>
-      <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
-        <rdf:type rdf:resource="http://dati.gov.it/onto/dcatapit#subTheme"/>
-        <skos:prefLabel xml:lang="it">0436 potere esecutivo e amministrazione pubblica</skos:prefLabel>
-      </skos:Concept>
-    </dct:subject>
-    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</dct:issued>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dcat:keyword>Monitoraggio</dcat:keyword>
-    <dcat:keyword>accessibilita</dcat:keyword>
-    <dcat:keyword>errori</dcat:keyword>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json12"/>
-  </dcatapit:Dataset>
-  <skos:Concept rdf:about="http://publications.europa.eu/resource/authority/data-theme/GOVE">
-    <skos:prefLabel>Governo e settore pubblico</skos:prefLabel>
-  </skos:Concept>
-  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita">
-    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
-    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
-    <dct:license/>
-    <dct:title>Dichiarazioni di accessibilita</dct:title>
-    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
-    <dct:description>Lo strumento attraverso il quale le PA rendono pubblico lo stato di accessibilita di ogni loro servizio.</dct:description>
-    <dct:identifier>agid:dichiarazioni-di-accessibilita</dct:identifier>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
     <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dct:rightsHolder>
-      <dcatapit:Agent rdf:about="agid">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:rightsHolder>
-    <dct:publisher>
-      <dcatapit:Agent rdf:nodeID="Nd117aa7f2e7b47fb9481d4a8aca59c7d">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:publisher>
-    <dct:subject>
-      <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
-        <rdf:type rdf:resource="http://dati.gov.it/onto/dcatapit#subTheme"/>
-        <skos:prefLabel xml:lang="it">0436 potere esecutivo e amministrazione pubblica</skos:prefLabel>
-      </skos:Concept>
-    </dct:subject>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-29</dct:issued>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dcat:keyword>Monitoraggio</dcat:keyword>
-    <dcat:keyword>accessibilita</dcat:keyword>
-    <dcat:keyword>dichiarazione</dcat:keyword>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json13"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dcat:keyword xml:lang="it">monitoraggio</dcat:keyword>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">siti web</dcat:keyword>
+    <dcat:keyword xml:lang="it">categoria IPA</dcat:keyword>
+    <dcat:keyword xml:lang="it">regioni</dcat:keyword>
+    <dcat:keyword xml:lang="en">monitoring</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">websites</dcat:keyword>
+    <dcat:keyword xml:lang="en">IPA category</dcat:keyword>
+    <dcat:keyword xml:lang="en">regions</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-en"/>
   </dcatapit:Dataset>
-  <skos:Concept rdf:about="http://publications.europa.eu/resource/authority/data-theme/GOVE">
-    <skos:prefLabel>Governo e settore pubblico</skos:prefLabel>
-  </skos:Concept>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3456</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">10577</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. XML file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">12159</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3853</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">10850</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. XML file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">12306</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+
+  <!-- Dataset: Elenco PA valutate da MAUVE++ -->
   <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
-    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
-    <dct:license/>
-    <dct:title>Elenco open data accessibilita</dct:title>
-    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
-    <dct:description>La pagina attraverso la quale puoi consultare e scaricare gratuitamente i dati e le informazioni presenti sul sito del monitoraggio dell’accessibilità di AgID.</dct:description>
     <dct:identifier>agid:elenco-open-data-accessibilita</dct:identifier>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/QUARTERLY"/>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dct:rightsHolder>
-      <dcatapit:Agent rdf:about="agid">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:rightsHolder>
-    <dct:publisher>
-      <dcatapit:Agent rdf:nodeID="Nd117aa7f2e7b47fb9481d4a8aca59c7d">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:publisher>
-    <dct:subject>
-      <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
-        <rdf:type rdf:resource="http://dati.gov.it/onto/dcatapit#subTheme"/>
-        <skos:prefLabel xml:lang="it">0436 potere esecutivo e amministrazione pubblica</skos:prefLabel>
-      </skos:Concept>
-    </dct:subject>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</dct:issued>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dcat:keyword>Monitoraggio</dcat:keyword>
-    <dcat:keyword>accessibilita</dcat:keyword>
-    <dcat:keyword>opendata</dcat:keyword>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv2"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json3"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml4"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv5"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json6"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml7"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv8"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json9"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml10"/>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dcat:keyword xml:lang="it">monitoraggio</dcat:keyword>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">MAUVE++</dcat:keyword>
+    <dcat:keyword xml:lang="it">pubbliche amministrazioni</dcat:keyword>
+    <dcat:keyword xml:lang="it">IPA</dcat:keyword>
+    <dcat:keyword xml:lang="en">monitoring</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">MAUVE++</dcat:keyword>
+    <dcat:keyword xml:lang="en">public administrations</dcat:keyword>
+    <dcat:keyword xml:lang="en">IPA</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml-en"/>
   </dcatapit:Dataset>
-  <skos:Concept rdf:about="http://publications.europa.eu/resource/authority/data-theme/GOVE">
-    <skos:prefLabel>Governo e settore pubblico</skos:prefLabel>
-  </skos:Concept>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1099847</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. JSON file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2254132</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. XML file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2296580</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. CSV file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1099863</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. JSON file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2596148</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. XML file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2980612</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+
+  <!-- Dataset: Obiettivi di accessibilità -->
   <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
-    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
-    <dct:license/>
-    <dct:title>Obiettivi di accessibilita</dct:title>
-    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
-    <dct:description>Lo strumento attraverso il quale le PA rendono pubblici gli obiettivi definiti per l'anno in corso</dct:description>
     <dct:identifier>agid:obiettivi-di-accessibilita</dct:identifier>
+    <dct:title xml:lang="it">Obiettivi di accessibilità</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
     <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dct:rightsHolder>
-      <dcatapit:Agent rdf:about="agid">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:rightsHolder>
-    <dct:publisher>
-      <dcatapit:Agent rdf:nodeID="Nd117aa7f2e7b47fb9481d4a8aca59c7d">
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
-        <dct:identifier>agid</dct:identifier>
-        <foaf:name>Iniziative Piano Nazionale di Ripresa e Resilienza</foaf:name>
-      </dcatapit:Agent>
-    </dct:publisher>
-    <dct:subject>
-      <skos:Concept rdf:about="http://eurovoc.europa.eu/100169">
-        <rdf:type rdf:resource="http://dati.gov.it/onto/dcatapit#subTheme"/>
-        <skos:prefLabel xml:lang="it">0436 potere esecutivo e amministrazione pubblica</skos:prefLabel>
-      </skos:Concept>
-    </dct:subject>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-27</dct:modified>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-31</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-31</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-03-30</dct:issued>
-    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-    <dcat:keyword>Monitoraggio</dcat:keyword>
-    <dcat:keyword>accessibilita</dcat:keyword>
-    <dcat:keyword>obiettivi</dcat:keyword>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json14"/>
-    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json15"/>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">obiettivi di accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">regioni</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility objectives</dcat:keyword>
+    <dcat:keyword xml:lang="en">regions</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-en"/>
   </dcatapit:Dataset>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dati-prodotti-dal-monitoraggio-automatizzato-dell'accessibilita/json11">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/monitoraggio%5Fper%5Fregione.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON del monitoraggio per regione</dct:description>
-    <dct:title>Monitoraggio per aregione</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">765</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json12">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/errori%5Friscontrati.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON degli errori riscontrati</dct:description>
-    <dct:title>Errori riscontrati</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. JSON file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2958</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json13">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/dichiarazione%5Ftrend%5Fanno.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON del trend delle dichiarazioni</dct:description>
-    <dct:title>Trend delle dichiarazioni</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. XML file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3553</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv2">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni%5Fit.csv"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="CSV"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato CSV delle dichiarazioni</dct:description>
-    <dct:title>Open Data dichiarazioni csv</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. CSV file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">773</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json3">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni%5Fit.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON delle dichiarazioni</dct:description>
-    <dct:title>Open Data dichiarazioni json</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. JSON file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3042</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml4">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni%5Fit.xml"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="XML"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato XML delle dichiarazioni</dct:description>
-    <dct:title>Open Data dichiarazioni xml</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Obiettivi di accessibilità - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. XML file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3721</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv5">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori%5Fit.csv"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="CSV"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato CSV degli errori</dct:description>
-    <dct:title>Open Data errori csv</dct:title>
+
+  <!-- Dataset: Dichiarazione di accessibilità -->
+  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:identifier>agid:dichiarazioni-di-accessibilita</dct:identifier>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità</dct:title>
+    <dct:title xml:lang="en">Accessibility statement</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-24</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-23</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-24</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-23</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-29</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">dichiarazione di accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">regioni</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility statement</dcat:keyword>
+    <dcat:keyword xml:lang="en">regions</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-en"/>
+  </dcatapit:Dataset>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">766</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json6">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori%5Fit.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON degli errori</dct:description>
-    <dct:title>Open Data errori json</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2855</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml7">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori%5Fit.xml"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="XML"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato XML degli errori</dct:description>
-    <dct:title>Open Data errori xml</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3345</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/csv8">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio%5Fit.csv"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="CSV"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato CSV del monitoraggio</dct:description>
-    <dct:title>Open Data monitoragigo csv</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">774</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/json9">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio%5Fit.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON del monitoraggio</dct:description>
-    <dct:title>Open Data monitoragigo json</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3023</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita/xml10">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio%5Fit.xml"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="XML"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato XML del monitoraggio</dct:description>
-    <dct:title>Open Data monitoragigo xml</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazione di accessibilità - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statement - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3681</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json14">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/obiettivi%5Flinea%5Fintervento.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON delle obiettivi per linee d'intervento</dct:description>
-    <dct:title>Interventi di accessibilità pubblicati per linea di intervento</dct:title>
+
+  <!-- Dataset: Errori -->
+  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:identifier>agid:gli-errori-di-accessibilita-identificabili-automaticamente</dct:identifier>
+    <dct:title xml:lang="it">Errori</dct:title>
+    <dct:title xml:lang="en">Errors</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-30</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-12-31</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dcat:keyword xml:lang="it">monitoraggio</dcat:keyword>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">errori</dcat:keyword>
+    <dcat:keyword xml:lang="it">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="it">criteri di successo</dcat:keyword>
+    <dcat:keyword xml:lang="en">monitoring</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">errors</dcat:keyword>
+    <dcat:keyword xml:lang="en">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="en">success criteria</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/csv-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/xml-it"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/csv-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json-en"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/xml-en"/>
+  </dcatapit:Dataset>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Errors - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1685</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json15">
-    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/obiettivi%5Fregione.json"/>
-    <dct:license>
-      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
-        <rdf:type rdf:resource="dct:LicenseDocument"/>
-        <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
-        <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
-      </dcatapit:LicenseDocument>
-    </dct:license>
-    <dct:format rdf:resource="JSON"/>
-    <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-    <dct:description>File in formato JSON delle obiettivi per regione</dct:description>
-    <dct:title>Interventi di accessibilità pubblicati per regieone</dct:title>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Errors - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. JSON file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5168</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
-<dcatapit:Organization rdf:about="https://monitoraggio.accessibilita.agid.gov.it/">
-  <rdf:type rdf:resource="vcard:Organization"/>
-  <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
-  <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Kind"/>
-  <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Organization"/>
-  <rdf:type rdf:resource="vcard:Kind"/>
-  <vcard:fn>Iniziative Piano Nazionale di Ripresa e Resilienza</vcard:fn>
-  <vcard:hasEmail rdf:resource="segreteriadg@agid.gov.it"/>
-  <vcard:hasTelephone>6852641</vcard:hasTelephone>
-  <vcard:hasURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/"/>
-</dcatapit:Organization>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/xml-it">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Errors - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. XML file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6498</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/csv-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Errors - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. CSV file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1500</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/json-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Errors - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. JSON file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4723</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente/xml-en">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Errori - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Errors - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. XML file, headers and values in English.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.xml"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.xml"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5780</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
 </rdf:RDF>
