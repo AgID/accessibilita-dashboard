@@ -3,20 +3,20 @@
             {
                 "conformita_en": "Compliant",
                 "conformita_it": "Conforme",
-                "siti_tematici": 49.87645906108886427500,
-                "siti_istituzionali": 36.45031783205085312800
+                "siti_tematici": 36.45031783205085312800,
+                "siti_istituzionali": 49.87645906108886427500
             },
             {
                 "conformita_en": "Non-compliant",
                 "conformita_it": "Non conforme",
-                "siti_tematici": 0.23856181306977933000,
-                "siti_istituzionali": 1.37169621947139511500
+                "siti_tematici": 1.37169621947139511500,
+                "siti_istituzionali": 0.23856181306977933000
             },
             {
                 "conformita_en": "Partially-compliant",
                 "conformita_it": "Parzialmente conforme",
-                "siti_tematici": 49.88497912584135639400,
-                "siti_istituzionali": 62.17798594847775175600
+                "siti_tematici": 62.17798594847775175600,
+                "siti_istituzionali": 49.88497912584135639400
             }
         ],
         "intestazione": {
