@@ -5,7 +5,7 @@ Tutte le principali modifiche saranno documentate in questo file.
 Il formato del file è basato su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 e questo progetto aderisce a [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.4.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/2.4.0) - 2026-12-01
+## [3.2.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/3.2.0) - 2026-12-01
 
 ### Changed
 
@@ -19,6 +19,27 @@ e questo progetto aderisce a [Semantic Versioning](https://semver.org/spec/v2.0.
 - Open data Errori: nomi dei criteri di successo in inglese nei file JSON e XML inglesi
 - Categoria "Scuole e Università" rinominata "Scuole" nel monitoraggio semplificato, nelle dichiarazioni e nel monitoraggio approfondito: comprende solo gli istituti scolastici (categoria IPA L33), le università sono conteggiate in "Altri Enti"
 - Descrizioni dei dataset open data, refusi nelle note di rilascio, data della versione 2.3.0
+- Dichiarazioni di accessibilità, confronto della conformità tra siti istituzionali e tematici: le due serie erano invertite
+
+## [3.1.1](https://github.com/AgID/accessibilita-dashboard/releases/tag/3.1.1) - 2026-11-25
+
+### Fixed
+
+- Deploy statico: `favicon.ico` tra i percorsi gestiti come non trovati
+
+## [3.1.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/3.1.0) - 2026-11-25
+
+### Added
+
+- Deploy statico: configurazione dei percorsi non trovati (`not_found_paths`)
+
+## [3.0.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/3.0.0) - 2026-11-24
+
+### Changed
+
+- Deploy statico su Devops-AWS (S3 e CloudFront): il sito è pubblicato come immagine `site` costruita con docker compose
+- Configurazione per ambiente (host del modulo Feedback e modalità API) letta a runtime da `config.js`, non più fissata in fase di build: la stessa immagine va in collaudo e in produzione
+- Accesso all'ambiente di collaudo limitato alla rete autorizzata o con credenziali
 
 ## [2.3.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/2.3.0) - 2026-01-14
 
