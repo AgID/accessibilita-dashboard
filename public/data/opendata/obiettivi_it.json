@@ -2,116 +2,110 @@
     {
         "cod_anno": 2025,
         "des_regione": "Lombardia",
-        "num_enti_tot": 3395,
-        "num_enti_obiettivi": 2180
+        "num_enti_tot": 3398,
+        "num_enti_obiettivi": 2198
     },
     {
         "cod_anno": 2025,
         "des_regione": "Piemonte",
-        "num_enti_tot": 2316,
-        "num_enti_obiettivi": 1221
+        "num_enti_tot": 2317,
+        "num_enti_obiettivi": 1230
     },
     {
         "cod_anno": 2025,
         "des_regione": "Veneto",
-        "num_enti_tot": 1697,
-        "num_enti_obiettivi": 1049
+        "num_enti_tot": 1695,
+        "num_enti_obiettivi": 1056
     },
     {
         "cod_anno": 2025,
         "des_regione": "Campania",
-        "num_enti_tot": 1975,
-        "num_enti_obiettivi": 970
+        "num_enti_tot": 1982,
+        "num_enti_obiettivi": 974
     },
     {
         "cod_anno": 2025,
         "des_regione": "Emilia-Romagna",
-        "num_enti_tot": 1356,
-        "num_enti_obiettivi": 859
+        "num_enti_tot": 1354,
+        "num_enti_obiettivi": 869
     },
     {
         "cod_anno": 2025,
         "des_regione": "Sicilia",
-        "num_enti_tot": 1860,
-        "num_enti_obiettivi": 798
+        "num_enti_tot": 1863,
+        "num_enti_obiettivi": 808
     },
     {
         "cod_anno": 2025,
         "des_regione": "Lazio",
-        "num_enti_tot": 1864,
-        "num_enti_obiettivi": 781
+        "num_enti_tot": 1869,
+        "num_enti_obiettivi": 787
     },
     {
         "cod_anno": 2025,
         "des_regione": "Puglia",
-        "num_enti_tot": 1264,
-        "num_enti_obiettivi": 671
+        "num_enti_tot": 1263,
+        "num_enti_obiettivi": 674
     },
     {
         "cod_anno": 2025,
         "des_regione": "Toscana",
-        "num_enti_tot": 1204,
-        "num_enti_obiettivi": 643
+        "num_enti_tot": 1205,
+        "num_enti_obiettivi": 648
     },
     {
         "cod_anno": 2025,
         "des_regione": "Sardegna",
-        "num_enti_tot": 932,
-        "num_enti_obiettivi": 493
+        "num_enti_tot": 934,
+        "num_enti_obiettivi": 505
     },
     {
         "cod_anno": 2025,
         "des_regione": "Calabria",
-        "num_enti_tot": 974,
-        "num_enti_obiettivi": 393
+        "num_enti_tot": 973,
+        "num_enti_obiettivi": 400
     },
     {
         "cod_anno": 2025,
         "des_regione": "Marche",
         "num_enti_tot": 701,
-        "num_enti_obiettivi": 384
+        "num_enti_obiettivi": 388
     },
     {
         "cod_anno": 2025,
         "des_regione": "Friuli-Venezia Giulia",
         "num_enti_tot": 585,
-        "num_enti_obiettivi": 361
+        "num_enti_obiettivi": 368
     },
     {
         "cod_anno": 2025,
         "des_regione": "Liguria",
-        "num_enti_tot": 624,
-        "num_enti_obiettivi": 269
+        "num_enti_tot": 622,
+        "num_enti_obiettivi": 275
     },
     {
         "cod_anno": 2025,
         "des_regione": "Abruzzo",
         "num_enti_tot": 728,
-        "num_enti_obiettivi": 255
+        "num_enti_obiettivi": 260
     },
     {
         "cod_anno": 2025,
         "des_regione": "Provincia autonoma di Trento",
         "num_enti_tot": 503,
-        "num_enti_obiettivi": 200
+        "num_enti_obiettivi": 203
     },
     {
         "cod_anno": 2025,
         "des_regione": "Umbria",
-        "num_enti_tot": 354,
-        "num_enti_obiettivi": 169
+        "num_enti_tot": 352,
+        "num_enti_obiettivi": 173
     },
     {
         "cod_anno": 2025,
         "des_regione": "Basilicata",
-        "num_enti_tot": 352,
-        "num_enti_obiettivi": 167
-    },
-    {
-        "cod_anno": 2025,
-        "des_regione": "Molise",
-        "num_enti_tot": 288,
-        "num_enti_obiettivi": 113
+        "num_enti_tot": 353,
+        "num_enti_obiettivi": 169
     },
     {
         "cod_anno": 2025,
@@ -121,8 +115,14 @@
     },
     {
         "cod_anno": 2025,
+        "des_regione": "Molise",
+        "num_enti_tot": 288,
+        "num_enti_obiettivi": 113
+    },
+    {
+        "cod_anno": 2025,
         "des_regione": "Provincia autonoma di Bolzano",
         "num_enti_tot": 495,
-        "num_enti_obiettivi": 56
+        "num_enti_obiettivi": 58
     }
 ]

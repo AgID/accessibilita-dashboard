@@ -13,7 +13,7 @@
     },
     {
         "region": "Veneto",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 615,
         "last_monitoring_date": "2025-06-30"
     },
@@ -31,7 +31,7 @@
     },
     {
         "region": "Valle d'Aosta/Vallée d'Aoste",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 41,
         "last_monitoring_date": "2025-06-30"
     },
@@ -49,7 +49,7 @@
     },
     {
         "region": "Umbria",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 138,
         "last_monitoring_date": "2025-06-30"
     },
@@ -67,7 +67,7 @@
     },
     {
         "region": "Toscana",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 523,
         "last_monitoring_date": "2025-06-30"
     },
@@ -85,7 +85,7 @@
     },
     {
         "region": "Sicilia",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 849,
         "last_monitoring_date": "2025-06-30"
     },
@@ -103,7 +103,7 @@
     },
     {
         "region": "Sardegna",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 273,
         "last_monitoring_date": "2025-06-30"
     },
@@ -121,7 +121,7 @@
     },
     {
         "region": "Puglia",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 656,
         "last_monitoring_date": "2025-06-30"
     },
@@ -139,7 +139,7 @@
     },
     {
         "region": "Provincia autonoma di Trento",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 74,
         "last_monitoring_date": "2025-06-30"
     },
@@ -157,7 +157,7 @@
     },
     {
         "region": "Provincia autonoma di Bolzano",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 111,
         "last_monitoring_date": "2025-06-30"
     },
@@ -175,7 +175,7 @@
     },
     {
         "region": "Piemonte",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 595,
         "last_monitoring_date": "2025-06-30"
     },
@@ -193,7 +193,7 @@
     },
     {
         "region": "Molise",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 55,
         "last_monitoring_date": "2025-06-30"
     },
@@ -211,7 +211,7 @@
     },
     {
         "region": "Marche",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 238,
         "last_monitoring_date": "2025-06-30"
     },
@@ -229,7 +229,7 @@
     },
     {
         "region": "Lombardia",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 1203,
         "last_monitoring_date": "2025-06-30"
     },
@@ -247,7 +247,7 @@
     },
     {
         "region": "Liguria",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 190,
         "last_monitoring_date": "2025-06-30"
     },
@@ -265,7 +265,7 @@
     },
     {
         "region": "Lazio",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 761,
         "last_monitoring_date": "2025-06-30"
     },
@@ -283,7 +283,7 @@
     },
     {
         "region": "Friuli-Venezia Giulia",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 166,
         "last_monitoring_date": "2025-06-30"
     },
@@ -301,7 +301,7 @@
     },
     {
         "region": "Emilia-Romagna",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 586,
         "last_monitoring_date": "2025-06-30"
     },
@@ -319,7 +319,7 @@
     },
     {
         "region": "Campania",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 974,
         "last_monitoring_date": "2025-06-30"
     },
@@ -337,7 +337,7 @@
     },
     {
         "region": "Calabria",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 304,
         "last_monitoring_date": "2025-06-30"
     },
@@ -355,7 +355,7 @@
     },
     {
         "region": "Basilicata",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 97,
         "last_monitoring_date": "2025-06-30"
     },
@@ -373,7 +373,7 @@
     },
     {
         "region": "Abruzzo",
-        "ipa_category": "Schools and Universities",
+        "ipa_category": "Schools",
         "num_websites": 202,
         "last_monitoring_date": "2025-06-30"
     }

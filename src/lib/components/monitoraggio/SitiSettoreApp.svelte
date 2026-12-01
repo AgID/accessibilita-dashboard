@@ -12,7 +12,7 @@
 
   let ordineSettori = [
     "Comuni e loro Consorzi e Associazioni",
-    "Scuole e Università",
+    "Scuole",
     "Altri Enti",
   ];
 

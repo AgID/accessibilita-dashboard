@@ -5,7 +5,22 @@ Tutte le principali modifiche saranno documentate in questo file.
 Il formato del file è basato su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 e questo progetto aderisce a [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.3.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/2.3.0) - 2025-01-14
+## [2.4.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/2.4.0) - 2026-12-01
+
+### Changed
+
+- Catalogo open data (`catalogAgid.rdf`) conforme a DCAT-AP_IT: copertura temporale, frequenza, parole chiave, dimensione e formato delle distribuzioni, titoli e descrizioni in inglese. Nuovo identificativo del dataset Monitoraggio semplificato (`monitoraggio-semplificato`)
+
+### Fixed
+
+- Open data Obiettivi di accessibilità: JSON e XML allineati al CSV (4° trimestre 2025)
+- Open data Dichiarazione di accessibilità: CSV allineato a JSON e XML (anno 2024-2025)
+- Open data Monitoraggio semplificato: intestazione del CSV inglese
+- Open data Errori: nomi dei criteri di successo in inglese nei file JSON e XML inglesi
+- Categoria "Scuole e Università" rinominata "Scuole" nel monitoraggio semplificato, nelle dichiarazioni e nel monitoraggio approfondito: comprende solo gli istituti scolastici (categoria IPA L33), le università sono conteggiate in "Altri Enti"
+- Descrizioni dei dataset open data, refusi nelle note di rilascio, data della versione 2.3.0
+
+## [2.3.0](https://github.com/AgID/accessibilita-dashboard/releases/tag/2.3.0) - 2026-01-14
 
 ### Changed
 
