@@ -16,7 +16,7 @@
 
 <row>
   <regione>Veneto</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>615</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -37,7 +37,7 @@
 
 <row>
   <regione>Valle d'Aosta/Vallée d'Aoste</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>41</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -58,7 +58,7 @@
 
 <row>
   <regione>Umbria</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>138</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -79,7 +79,7 @@
 
 <row>
   <regione>Toscana</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>523</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -100,7 +100,7 @@
 
 <row>
   <regione>Sicilia</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>849</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -121,7 +121,7 @@
 
 <row>
   <regione>Sardegna</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>273</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -142,7 +142,7 @@
 
 <row>
   <regione>Puglia</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>656</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -163,7 +163,7 @@
 
 <row>
   <regione>Provincia autonoma di Trento</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>74</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -184,7 +184,7 @@
 
 <row>
   <regione>Provincia autonoma di Bolzano</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>111</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -205,7 +205,7 @@
 
 <row>
   <regione>Piemonte</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>595</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -226,7 +226,7 @@
 
 <row>
   <regione>Molise</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>55</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -247,7 +247,7 @@
 
 <row>
   <regione>Marche</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>238</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -268,7 +268,7 @@
 
 <row>
   <regione>Lombardia</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>1203</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -289,7 +289,7 @@
 
 <row>
   <regione>Liguria</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>190</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -310,7 +310,7 @@
 
 <row>
   <regione>Lazio</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>761</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -331,7 +331,7 @@
 
 <row>
   <regione>Friuli-Venezia Giulia</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>166</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -352,7 +352,7 @@
 
 <row>
   <regione>Emilia-Romagna</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>586</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -373,7 +373,7 @@
 
 <row>
   <regione>Campania</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>974</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -394,7 +394,7 @@
 
 <row>
   <regione>Calabria</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>304</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -415,7 +415,7 @@
 
 <row>
   <regione>Basilicata</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>97</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>
@@ -436,7 +436,7 @@
 
 <row>
   <regione>Abruzzo</regione>
-  <categoria_ipa>Scuole e Università</categoria_ipa>
+  <categoria_ipa>Scuole</categoria_ipa>
   <num_siti>202</num_siti>
   <data_ultimo_monitoraggio>2025-06-30</data_ultimo_monitoraggio>
 </row>

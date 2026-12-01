@@ -16,7 +16,7 @@
 
 <row>
   <region>Veneto</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>615</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -37,7 +37,7 @@
 
 <row>
   <region>Valle d'Aosta/Vallée d'Aoste</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>41</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -58,7 +58,7 @@
 
 <row>
   <region>Umbria</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>138</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -79,7 +79,7 @@
 
 <row>
   <region>Toscana</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>523</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -100,7 +100,7 @@
 
 <row>
   <region>Sicilia</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>849</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -121,7 +121,7 @@
 
 <row>
   <region>Sardegna</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>273</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -142,7 +142,7 @@
 
 <row>
   <region>Puglia</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>656</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -163,7 +163,7 @@
 
 <row>
   <region>Provincia autonoma di Trento</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>74</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -184,7 +184,7 @@
 
 <row>
   <region>Provincia autonoma di Bolzano</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>111</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -205,7 +205,7 @@
 
 <row>
   <region>Piemonte</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>595</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -226,7 +226,7 @@
 
 <row>
   <region>Molise</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>55</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -247,7 +247,7 @@
 
 <row>
   <region>Marche</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>238</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -268,7 +268,7 @@
 
 <row>
   <region>Lombardia</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>1203</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -289,7 +289,7 @@
 
 <row>
   <region>Liguria</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>190</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -310,7 +310,7 @@
 
 <row>
   <region>Lazio</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>761</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -331,7 +331,7 @@
 
 <row>
   <region>Friuli-Venezia Giulia</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>166</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -352,7 +352,7 @@
 
 <row>
   <region>Emilia-Romagna</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>586</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -373,7 +373,7 @@
 
 <row>
   <region>Campania</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>974</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -394,7 +394,7 @@
 
 <row>
   <region>Calabria</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>304</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -415,7 +415,7 @@
 
 <row>
   <region>Basilicata</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>97</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>
@@ -436,7 +436,7 @@
 
 <row>
   <region>Abruzzo</region>
-  <ipa_category>Schools and Universities</ipa_category>
+  <ipa_category>Schools</ipa_category>
   <num_websites>202</num_websites>
   <last_monitoring_date>2025-06-30</last_monitoring_date>
 </row>

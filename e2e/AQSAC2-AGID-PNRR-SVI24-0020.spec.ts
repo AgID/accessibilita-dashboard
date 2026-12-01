@@ -165,7 +165,7 @@ testSiteImprove(
     await testSiteImprove.step(`Paragrafo 8 colonne`, async () => {
       const paragraph = page.locator("p", {
         hasText:
-          "Il monitoraggio dell'accessibilità effettuato da AgID comprende diverse PA e si estende a numerosi ambiti. Questo il numero di siti web monitorati nel trimestre da MAUVE++, suddivisi per tipologia di PA: Comuni e loro Consorzi e Associazioni, Scuole e Università, Altri Enti.",
+          "Il monitoraggio dell'accessibilità effettuato da AgID comprende diverse PA e si estende a numerosi ambiti. Questo il numero di siti web monitorati nel trimestre da MAUVE++, suddivisi per tipologia di PA: Comuni e loro Consorzi e Associazioni, Scuole, Altri Enti.",
       });
       await expect(paragraph).toBeVisible();
       const container = paragraph.locator(
@@ -195,7 +195,7 @@ testSiteImprove(
     await testSiteImprove.step(`Paragrafo 8 colonne`, async () => {
       const paragraph = page.locator("p", {
         hasText:
-          "Il monitoraggio dell'accessibilità effettuato da AgID comprende diverse PA e si estende a numerosi ambiti. Questo il numero di siti web monitorati suddivisi per tipologia di PA: Comuni e loro Consorzi e Associazioni, Scuole e Università, Altri Enti.",
+          "Il monitoraggio dell'accessibilità effettuato da AgID comprende diverse PA e si estende a numerosi ambiti. Questo il numero di siti web monitorati suddivisi per tipologia di PA: Comuni e loro Consorzi e Associazioni, Scuole, Altri Enti.",
       });
       await expect(paragraph).toBeVisible();
       const container = paragraph.locator(
