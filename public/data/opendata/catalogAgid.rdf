@@ -22,12 +22,13 @@
     <foaf:homepage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
     <dcat:themeTaxonomy rdf:resource="http://publications.europa.eu/resource/authority/data-theme"/>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-30</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dct:modified>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente"/>
   </dcatapit:Catalog>
 
@@ -68,20 +69,20 @@
     <skos:prefLabel xml:lang="it">potere esecutivo e amministrazione pubblica</skos:prefLabel>
   </skos:Concept>
 
-  <!-- Dataset: Monitoraggio semplificato -->
+  <!-- Dataset: Monitoraggio semplificato PNRR 1.4.2 -->
   <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dct:identifier>agid:monitoraggio-semplificato</dct:identifier>
-    <dct:title xml:lang="it">Monitoraggio semplificato</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
     <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
     <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
     <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/IRREG"/>
     <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
@@ -116,10 +117,10 @@
   </dcatapit:Dataset>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - CSV (italiano)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - CSV (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -132,10 +133,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - JSON (italiano)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - JSON (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -148,10 +149,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - XML (italiano)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - XML (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. XML file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. XML file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_it.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -164,10 +165,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/csv-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - CSV (inglese)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - CSV (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. CSV file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -180,10 +181,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/json-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - JSON (inglese)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - JSON (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. JSON file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -196,10 +197,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato/xml-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Monitoraggio semplificato - XML (inglese)</dct:title>
-    <dct:title xml:lang="en">Simplified monitoring - XML (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by IPA category and Region or autonomous Province. XML file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Monitoraggio semplificato PNRR 1.4.2 - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring PNRR 1.4.2 - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per categoria IPA e Regione o Provincia autonoma. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by IPA category and Region or autonomous Province. XML file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio_en.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -217,14 +218,14 @@
     <dct:identifier>agid:elenco-open-data-accessibilita</dct:identifier>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
     <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
     <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
     <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/IRREG"/>
     <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
@@ -261,8 +262,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - CSV (italiano)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - CSV (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato CSV, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. CSV file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. CSV file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -277,8 +278,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - JSON (italiano)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - JSON (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato JSON, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. JSON file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. JSON file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -293,8 +294,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - XML (italiano)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - XML (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato XML, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. XML file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. XML file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_it.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -309,8 +310,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - CSV (inglese)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - CSV (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato CSV, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. CSV file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. CSV file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -325,8 +326,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - JSON (inglese)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - JSON (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato JSON, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. JSON file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. JSON file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -341,8 +342,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Elenco PA valutate da MAUVE++ - XML (inglese)</dct:title>
     <dct:title xml:lang="en">List of PAs evaluated by MAUVE++ - XML (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene l'elenco delle PA valutate nell'ultimo monitoraggio. File in formato XML, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains the list of PAs evaluated in the latest monitoring. XML file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene l'elenco delle PA valutate nel monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the list of PAs evaluated in the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025. XML file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/enti_monitorati_en.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -354,14 +355,14 @@
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
 
-  <!-- Dataset: Obiettivi di accessibilità -->
+  <!-- Dataset: Obiettivi di accessibilità (aggregazione territoriale) -->
   <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dct:identifier>agid:obiettivi-di-accessibilita</dct:identifier>
-    <dct:title xml:lang="it">Obiettivi di accessibilità</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
     <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
@@ -398,10 +399,10 @@
   </dcatapit:Dataset>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - CSV (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - CSV (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. CSV file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. CSV file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -414,10 +415,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - JSON (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - JSON (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. JSON file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. JSON file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -430,10 +431,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - XML (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - XML (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. XML file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. XML file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_it.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -446,10 +447,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/csv-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - CSV (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - CSV (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. CSV file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. CSV file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -462,10 +463,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/json-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - JSON (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - JSON (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. JSON file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. JSON file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -478,10 +479,10 @@
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita/xml-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Obiettivi di accessibilità - XML (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility objectives - XML (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato gli obiettivi di accessibilità per l'anno e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published their accessibility objectives for the year and the total number of entities active in the IPA index. XML file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Obiettivi di accessibilità (aggregazione territoriale) - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility objectives (territorial aggregation) - XML (English)</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che, nell'anno 2025, hanno compilato gli obiettivi di accessibilità tramite l'applicativo Form AgID e il numero totale di enti attivi nell'Indice PA. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains, by Region or autonomous Province, the number of entities that, in 2025, filled in their accessibility objectives through the AgID Form application and the total number of entities active in the IPA index. XML file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/obiettivi_en.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -493,20 +494,20 @@
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
 
-  <!-- Dataset: Dichiarazione di accessibilità -->
+  <!-- Dataset: Dichiarazioni di accessibilità (aggregazione territoriale) -->
   <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dct:identifier>agid:dichiarazioni-di-accessibilita</dct:identifier>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità</dct:title>
-    <dct:title xml:lang="en">Accessibility statement</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
     <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
     <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
     <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/NEVER"/>
     <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
@@ -537,99 +538,158 @@
   </dcatapit:Dataset>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - CSV (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - CSV (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - CSV (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - CSV (Italian)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">766</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - JSON (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - JSON (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - JSON (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - JSON (Italian)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2855</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-it">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - XML (italiano)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - XML (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in Italian.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - XML (italiano)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - XML (Italian)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_it.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3345</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/csv-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - CSV (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - CSV (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - CSV (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - CSV (English)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. CSV file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">774</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/json-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - JSON (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - JSON (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - JSON (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - JSON (English)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. JSON file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3023</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita/xml-en">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="it">Dichiarazione di accessibilità - XML (inglese)</dct:title>
-    <dct:title xml:lang="en">Accessibility statement - XML (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in English.</dct:description>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità (aggregazione territoriale) - XML (inglese)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements (territorial aggregation) - XML (English)</dct:title>
+    <dct:description xml:lang="it">Dataset non più aggiornato e destinato a essere rimosso. Le dichiarazioni di accessibilità sono pubblicate, una per riga, nel dataset Dichiarazioni di accessibilità. Il dataset contiene, per Regione o Provincia autonoma, il numero di enti che hanno pubblicato almeno una dichiarazione di accessibilità tra il 24 settembre 2024 e il 23 settembre 2025 e il numero totale di enti attivi nell'Indice PA al 23 settembre 2025. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">This dataset is no longer updated and will be removed. Accessibility statements are published, one per row, in the dataset Accessibility statements. The dataset contains, by Region or autonomous Province, the number of entities that published at least one accessibility statement between 24 September 2024 and 23 September 2025 and the total number of entities active in the IPA index on 23 September 2025. XML file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni_en.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/xml"/>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
-    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"/>
     <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3681</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dct:modified>
+  </dcatapit:Distribution>
+
+  <!-- Dataset: Dichiarazioni di accessibilità -->
+  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-accessibilita">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:identifier>agid:dichiarazioni-accessibilita</dct:identifier>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità</dct:title>
+    <dct:title xml:lang="en">Accessibility statements</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene le dichiarazioni di accessibilità pubblicate dalle pubbliche amministrazioni sulla piattaforma di AgID (form.agid.gov.it), una riga per ogni pubblicazione. Per ogni dichiarazione riporta il sito web o l'app a cui si riferisce, lo stato di conformità, il metodo di valutazione, la versione WCAG, i contenuti non accessibili con le motivazioni, il meccanismo di feedback e le altre informazioni del modulo, come inserite dall'ente. L'ente è indicato con il codice IPA. Ogni distribuzione contiene le dichiarazioni pubblicate in un anno, dal 24 settembre al 23 settembre successivo, data entro cui le dichiarazioni vanno pubblicate.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the accessibility statements published by public administrations on the AgID platform (form.agid.gov.it), one row per publication. For each statement it reports the website or app it refers to, the compliance status, the evaluation method, the WCAG version, the non-accessible content with the reasons, the feedback mechanism and the other information in the form, as entered by the administration. The administration is identified by its IPA code. Each distribution contains the statements published in one year, from 24 September to the following 23 September, the deadline for publishing the statements.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-24</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-23</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-24</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-23</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-12</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dct:modified>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">dichiarazione di accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">siti web</dcat:keyword>
+    <dcat:keyword xml:lang="it">app</dcat:keyword>
+    <dcat:keyword xml:lang="it">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="it">pubbliche amministrazioni</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility statement</dcat:keyword>
+    <dcat:keyword xml:lang="en">websites</dcat:keyword>
+    <dcat:keyword xml:lang="en">mobile apps</dcat:keyword>
+    <dcat:keyword xml:lang="en">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="en">public administrations</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-accessibilita/2025-2026-csv"/>
+  </dcatapit:Dataset>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-accessibilita/2025-2026-csv">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Dichiarazioni di accessibilità - dal 24/09/2025 al 23/09/2026 (CSV)</dct:title>
+    <dct:title xml:lang="en">Accessibility statements - 24 September 2025 to 23 September 2026 (CSV)</dct:title>
+    <dct:description xml:lang="it">Dichiarazioni di accessibilità pubblicate dal 24/09/2025 al 23/09/2026 compresi. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">Accessibility statements published from 24 September 2025 to 23 September 2026 inclusive. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni-accessibilita-2025-2026.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni-accessibilita-2025-2026.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">27787263</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dct:modified>
   </dcatapit:Distribution>
 
   <!-- Dataset: Errori -->
@@ -638,14 +698,14 @@
     <dct:identifier>agid:gli-errori-di-accessibilita-identificabili-automaticamente</dct:identifier>
     <dct:title xml:lang="it">Errori</dct:title>
     <dct:title xml:lang="en">Errors</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level.</dct:description>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
     <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
     <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
     <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
-    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/IRREG"/>
     <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
@@ -682,8 +742,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - CSV (italiano)</dct:title>
     <dct:title xml:lang="en">Errors - CSV (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. CSV file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. CSV file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -698,8 +758,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - JSON (italiano)</dct:title>
     <dct:title xml:lang="en">Errors - JSON (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. JSON file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. JSON file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -714,8 +774,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - XML (italiano)</dct:title>
     <dct:title xml:lang="en">Errors - XML (Italian)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in italiano.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. XML file, headers and values in Italian.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. XML file, headers and values in Italian.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_it.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>
@@ -730,8 +790,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - CSV (inglese)</dct:title>
     <dct:title xml:lang="en">Errors - CSV (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. CSV file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato CSV, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. CSV file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.csv"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.csv"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
@@ -746,8 +806,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - JSON (inglese)</dct:title>
     <dct:title xml:lang="en">Errors - JSON (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. JSON file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato JSON, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. JSON file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -762,8 +822,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Errori - XML (inglese)</dct:title>
     <dct:title xml:lang="en">Errors - XML (English)</dct:title>
-    <dct:description xml:lang="it">Il file contiene i dati aggregati dell'ultimo monitoraggio, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in inglese.</dct:description>
-    <dct:description xml:lang="en">The file contains aggregate data from the latest monitoring, distributed by principle, success criterion and compliance level. XML file, headers and values in English.</dct:description>
+    <dct:description xml:lang="it">Il dataset contiene i dati aggregati del monitoraggio semplificato condotto con cadenza trimestrale nell’ambito della Misura 1.4.2 del PNRR fino al 30 giugno 2025, distribuiti per principio, criterio di successo e livello di conformità. File in formato XML, intestazioni e valori in inglese.</dct:description>
+    <dct:description xml:lang="en">The dataset contains aggregate data from the simplified monitoring carried out quarterly under Measure 1.4.2 of the PNRR until 30 June 2025, distributed by principle, success criterion and compliance level. XML file, headers and values in English.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.xml"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/errori_en.xml"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XML"/>

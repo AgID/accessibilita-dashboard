@@ -48,11 +48,17 @@
 
 <svelte:window bind:innerWidth />
 {#if !loading}
+  <!-- Due tabelle: il campo "tabella" di opendata.json indica dove va ogni riga. -->
   <DataTable
     {columns}
-    rows={response}
+    rows={response.filter((r) => r.tabella === "generale")}
     canDownload={false}
-    defaultSortBy={`periodo_${$locale}`}
     title={$t("opendata.subtitle")}
+  />
+  <DataTable
+    {columns}
+    rows={response.filter((r) => r.tabella === "pnrr")}
+    canDownload={false}
+    title={$t("opendata.subtitlePnrr")}
   />
 {/if}

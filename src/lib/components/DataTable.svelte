@@ -11,6 +11,8 @@
     csvRows?: any[];
     title?: string;
     periodoMonitoraggio?: string;
+    // Chiave della traduzione per l'etichetta del periodo (es. "Periodo di monitoraggio PNRR: ").
+    periodoLabelKey?: string;
     defaultSortBy?: string;
     descending?: boolean;
     rowsLimit?: number;
@@ -28,6 +30,7 @@
     csvRows = [],
     title = "",
     periodoMonitoraggio = "",
+    periodoLabelKey = "layout.periodoMonitoraggio",
     defaultSortBy = "",
     descending = false,
     rowsLimit = 0,
@@ -139,32 +142,9 @@
     hiddenElement.click();
   }
 
-  function getMappedName(name) {
-    const mapping = {
-      monitoraggio_it: ["monitoraggio"],
-      monitoraggio_en: ["monitoring"],
-      dichiarazioni_it: ["dichiarazioni"],
-      dichiarazioni_en: ["statement"],
-      errori_it: ["errori"],
-      errori_en: ["errors"],
-      enti_monitorati_it: ["Pa_valutate"],
-      enti_monitorati_en: ["evaluated_Pa"],
-      obiettivi_it: ["obiettivi"],
-      obiettivi_en: ["objectives"],
-    };
-
-    for (const key in mapping) {
-      if (mapping[key].includes(name)) {
-        return key;
-      }
-    }
-
-    return name;
-  }
-
-  async function openDataDownload(filename, ext, downloadFilename) {
-    const name = getMappedName(filename);
-    const rs = await fetch(`/data/opendata/${name}.${ext}`);
+  // file: nome del file in public/data/opendata, senza estensione (campi file_it/file_en di opendata.json).
+  async function openDataDownload(file, ext, downloadFilename) {
+    const rs = await fetch(`/data/opendata/${file}.${ext}`);
     const data = await rs.blob();
     var hiddenElement = document.createElement("a");
     hiddenElement.href = window.URL.createObjectURL(data);
@@ -179,20 +159,6 @@
     pdf.target = "_blank";
     pdf.download = `${downloadFilename ? downloadFilename : title}.pdf`;
     pdf.click();
-  }
-
-  function filename(name) {
-    if (name == "Monitoraggio semplificato") return "monitoraggio";
-    else if (name == "Simplified monitoring") return "monitoring";
-    else if (name == "Dichiarazione di accessibilità") return "dichiarazioni";
-    else if (name == "Accessibility statement") return "statement";
-    else if (name == "Errori") return "errori";
-    else if (name == "Errors") return "errors";
-    else if (name == "Elenco PA valutate da MAUVE++") return "Pa_valutate";
-    else if (name == "List of PAs evaluated by MAUVE++") return "evaluated_Pa";
-    else if (name == "Obiettivi di accessibilità") return "obiettivi";
-    else if (name == "Accessibility objectives") return "objectives";
-    else return "file_non_trovato";
   }
 
   onMount(() => {
@@ -264,7 +230,7 @@
   <div class="d-flex justify-content-between">
     {#if periodoMonitoraggio}
       <p class="periodoLabel text-start d-inline-block">
-        {$t("layout.periodoMonitoraggio")}
+        {$t(periodoLabelKey)}
         <span class="periodoDate">
           {periodoMonitoraggio}
         </span>
@@ -375,52 +341,23 @@
               {#each columns as col}
                 {#if col.field == "action"}
                   <td style="width: {window.innerWidth < 768 ? 25 : 14}%">
-                    <button
-                      class="download-buttons"
-                      onclick={() =>
-                        openDataDownload(
-                          filename(row[`nome_${$locale}`]),
-                          "csv",
-                          `${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`
-                        )}
-                      aria-hidden="false"
-                      title={`${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`}
-                    >
-                      <span style="font-size: 16px; text-decoration: underline"
-                        >csv</span
+                    {#each row.formati as ext}
+                      <button
+                        class="download-buttons"
+                        onclick={() =>
+                          openDataDownload(
+                            row[`file_${$locale}`],
+                            ext,
+                            row[`download_${$locale}`]
+                          )}
+                        aria-hidden="false"
+                        title={row[`download_${$locale}`]}
                       >
-                    </button>
-                    <button
-                      class="download-buttons"
-                      onclick={() =>
-                        openDataDownload(
-                          filename(row[`nome_${$locale}`]),
-                          "xml",
-                          `${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`
-                        )}
-                      onmousedown={() => {}}
-                      aria-hidden="false"
-                      title={`${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`}
-                    >
-                      <span style="font-size: 16px; text-decoration: underline"
-                        >xml</span
-                      >
-                    </button>
-                    <button
-                      class="download-buttons"
-                      onclick={() =>
-                        openDataDownload(
-                          filename(row[`nome_${$locale}`]),
-                          "json",
-                          `${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`
-                        )}
-                      aria-hidden="false"
-                      title={`${filename(row[`nome_${$locale}`])}_${row[`periodo_${$locale}`]}`}
-                    >
-                      <span style="font-size: 16px; text-decoration: underline"
-                        >json</span
-                      >
-                    </button>
+                        <span style="font-size: 16px; text-decoration: underline"
+                          >{ext}</span
+                        >
+                      </button>
+                    {/each}
                   </td>
                 {:else}
                   <td role="cell" style="text-align: {col.align || 'left'}">
