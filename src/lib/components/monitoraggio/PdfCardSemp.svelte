@@ -54,6 +54,7 @@
   <div class="col-12 col-md-9 col-lg-6 col-xl-5">
     {#if numPDF && numSiti && numPA}
       <KpiThreeCard
+        periodoLabelKey="layout.periodoMonitoraggioPnrr"
         periodoMonitoraggio={monitoraggioDateFormatted}
         firstImg="account_balance"
         firstLabel={$t("moniPDFCard.cardTitle3")}

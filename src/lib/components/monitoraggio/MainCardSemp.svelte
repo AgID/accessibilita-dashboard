@@ -41,6 +41,14 @@
     <h2 class="h3">
       {$t("moniMainCard.subtitleSemp")}
     </h2>
+    <div class="callout mt-4 mb-0" role="note">
+      <div class="callout-title">
+        <Icon name="it it-info-circle" ariaHidden={true} />
+        {$t("moniMainCard.notaTitolo")}
+      </div>
+      <p>{$t("moniMainCard.nota1")}</p>
+      <p class="mb-0">{$t("moniMainCard.nota2")}</p>
+    </div>
     <p class="py-3 pe-xl-5 me-xl-5 pb-0 mb-0">
       {$t("moniMainCard.descrSemp1")}
       <a
@@ -58,14 +66,13 @@
         doubleBreak: "<br/><br/>",
         break: "<br/>",
       })}
-      <a href="/opendata" title="open data">{$t("moniMainCard.opendataLink")}</a
-      >{$t("moniMainCard.descrSemp3")}
     </p>
   </div>
 
   <div class="col-12 col-md-9 col-lg-6 col-xl-5">
     {#if item}
       <KpiThreeCard
+        periodoLabelKey="layout.periodoMonitoraggioPnrr"
         periodoMonitoraggio={monitoraggioDateFormatted}
         firstImg="account_balance"
         firstLabel={$t("moniMainCard.cardTitle3")}

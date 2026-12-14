@@ -4,7 +4,7 @@ export default {
     "moniDettaglio.downloadSemp": "Il monitoraggio -semplificato- in dettaglio",
     "moniDettaglio.downloadAppr": "Il monitoraggio -approfondito- in dettaglio",
     "moniDettaglio.description":
-      "La tabella riporta i <span class='fw-semibold'>dati</span> del monitoraggio <span class='fw-semibold'>semplificato</span> (dati su base trimestrale) e <span class='fw-semibold'>approfondito</span> (dati su base annuale) relativi al periodo <span class='fw-semibold'>gennaio {{firstDate}} - {{lastDate}}</span>. <br/> Per il monitoraggio semplicato sono disponibili ulteriori dettagli nei formati CVS e PDF.",
+      "La tabella riporta i <span class='fw-semibold'>dati</span> del monitoraggio <span class='fw-semibold'>semplificato</span> (dati trimestrali del periodo PNRR) e <span class='fw-semibold'>approfondito</span> (dati su base annuale) relativi al periodo <span class='fw-semibold'>gennaio {{firstDate}} - {{lastDate}}</span>. <br/> Per il monitoraggio semplificato sono disponibili ulteriori dettagli nei formati CSV e PDF.",
     "moniDettaglio.semplificato": "Semplificato",
     "moniDettaglio.approfondito": "Approfondito",
     "moniDettaglio.siti": "Siti web valutati",
@@ -25,7 +25,7 @@ export default {
     "moniDettaglio.downloadSemp": "Monitoring -simplified- in detail",
     "moniDettaglio.downloadAppr": "Monitoring -in depth- in detail",
     "moniDettaglio.description":
-      "The table shows <span class='fw-semibold'>data</span> from <span class='fw-semibold'>simplified</span> monitoring (quarterly data) and <span class='fw-semibold'>in-depth</span> monitoring (annual data) for the period <span class='fw-semibold'>January {{firstDate}} - {{lastDate}}</span>. <br/> Further details for simplified monitoring are available in CVS and PDF formats.",
+      "The table shows <span class='fw-semibold'>data</span> from <span class='fw-semibold'>simplified</span> monitoring (quarterly data from the PNRR period) and <span class='fw-semibold'>in-depth</span> monitoring (annual data) for the period <span class='fw-semibold'>January {{firstDate}} - {{lastDate}}</span>. <br/> Further details for simplified monitoring are available in CSV and PDF formats.",
     "moniDettaglio.semplificato": "Simplified",
     "moniDettaglio.approfondito": "In-depth",
     "moniDettaglio.siti": "Evaluated websites",

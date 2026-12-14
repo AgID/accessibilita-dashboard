@@ -48,7 +48,7 @@
     <div class="col-lg-8 mx-auto">
       <h3 class="h3 pb-2">{$t("erroriPrincipio.title")}</h3>
       <p class="periodoLabel pb-2">
-        {$t("layout.periodoMonitoraggio")}
+        {$t("layout.periodoMonitoraggioPnrr")}
         <span class="periodoDate">
           {periodoMonitoraggio}
         </span>

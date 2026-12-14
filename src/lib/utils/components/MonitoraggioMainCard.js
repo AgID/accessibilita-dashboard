@@ -1,16 +1,18 @@
 export default {
   it: {
+    "moniMainCard.notaTitolo": "Nota informativa",
+    "moniMainCard.nota1":
+      "Tutti i dati presenti in questa pagina sono riferiti alle attività straordinarie di monitoraggio realizzate nell'ambito del PNRR 1.4.2 \"Citizen Inclusion\". Il numero di siti web e di soggetti monitorati nel periodo PNRR è significativamente superiore a quello previsto dal monitoraggio ordinario effettuato da AgID ai sensi della Direttiva (UE) 2016/2102 (WAD). Con la conclusione del PNRR, le attività di monitoraggio proseguono secondo il campionamento e le modalità stabilite dalla normativa europea.",
+    "moniMainCard.nota2":
+      "I dati visualizzati nelle sezioni storiche e negli indicatori riportati in questa pagina devono pertanto essere interpretati come riferiti al programma straordinario di monitoraggio finanziato dal PNRR e non rappresentano il perimetro del monitoraggio ordinario attualmente svolto da AgID.",
     "moniMainCard.titleSemp": "Monitoraggio semplificato",
     "moniMainCard.titleAppr": "Monitoraggio approfondito",
-    "moniMainCard.subtitleSemp": "Dati prodotti dal monitoraggio semplificato",
+    "moniMainCard.subtitleSemp": "Dati prodotti dal monitoraggio semplificato PNRR",
     "moniMainCard.subtitleAppr": "Dati prodotti dal monitoraggio approfondito",
     "moniMainCard.descrSemp1":
-      "Il monitoraggio semplificato è realizzato ogni tre mesi attraverso il validatore ",
+      "Per i siti web, l’analisi è stata condotta con il validatore ",
     "moniMainCard.descrSemp2":
-      ", che analizza l’accessibilità di siti web e documenti PDF delle PA sui livelli di conformità A e AA, obbligatori per legge. {{doubleBreak}} Per i siti web, l’analisi è condotta in maniera automatizzata su 31 dei 50 criteri di successo indicati nelle WCAG 2.1, attraverso la scansione del codice sorgente e il contenuto presente nei rispettivi supporti monitorati. Per quanto possibile, il monitoraggio avviene su più pagine di uno stesso sito web e su più siti web di una PA. {{doubleBreak}} L’uso di un sistema automatizzato permette di effettuare monitoraggi più ravvicinati nel tempo e di verificare l’accessibilità di sempre più siti web; il set di domini su cui il monitoraggio si svolge è costantemente arricchito e revisionato, per dare una rappresentazione quanto più completa, corretta e aggiornata dello stato di accessibilità digitale delle Pubbliche Amministrazioni. {{break}} In questo modo si genera un ricchissimo ",
-    "moniMainCard.opendataLink": "patrimonio di dati",
-    "moniMainCard.descrSemp3":
-      ", che per la prima volta in Italia tutti i cittadini possono consultare e che le PA possono utilizzare per rendere i loro servizi sempre più fruibili e inclusivi.",
+      " in maniera automatizzata su 31 dei 50 criteri di successo indicati nelle WCAG 2.1, attraverso la scansione del codice sorgente e il contenuto presente nei rispettivi supporti monitorati. {{doubleBreak}} L'uso di un sistema automatizzato ha permesso di effettuare monitoraggi più ravvicinati nel tempo.",
     "moniMainCard.descrAppr1":
       "Ogni anno AgID conduce anche un monitoraggio approfondito su un campione rappresentativo di siti web, app e relativi documenti PDF delle Pubbliche Amministrazioni. {{break}} Il monitoraggio è effettuato da un gruppo di esperti di accessibilità, facendo riferimento alla norma tecnica ",
     "moniMainCard.descrAppr2": "che incorpora le ",
@@ -26,24 +28,26 @@ export default {
     "moniMainCard.cardTitle3": "PA con almeno un sito web valutato",
   },
   en: {
+    "moniMainCard.notaTitolo": "Information note",
+    "moniMainCard.nota1":
+      "All the data on this page refer to the extraordinary monitoring activities carried out under PNRR measure 1.4.2 \"Citizen Inclusion\". The number of websites and entities monitored during the PNRR period is significantly higher than that provided for by the ordinary monitoring carried out by AgID under Directive (EU) 2016/2102 (WAD). With the end of the PNRR, monitoring activities continue according to the sampling and methods established by European legislation.",
+    "moniMainCard.nota2":
+      "The data shown in the historical sections and in the indicators on this page must therefore be interpreted as referring to the extraordinary monitoring programme funded by the PNRR and do not represent the scope of the ordinary monitoring currently carried out by AgID.",
     "moniMainCard.titleSemp": "Simplified monitoring",
     "moniMainCard.titleAppr": "In-depth monitoring",
-    "moniMainCard.subtitleSemp": "Data produced by simplified monitoring",
+    "moniMainCard.subtitleSemp": "Data produced by PNRR simplified monitoring",
     "moniMainCard.subtitleAppr": "Data produced by in-depth monitoring",
     "moniMainCard.descrSemp1":
-      "Simplified monitoring is performed every three months through the validator ",
+      "For websites, the analysis was carried out with the validator ",
     "moniMainCard.descrSemp2":
-      ", which analyses the accessibility of websites and PDF documents of PAs on the A and AA compliance levels, required by law. {{break}} For websites, the analysis is conducted in an automated manner on 31 of the 50 success criteria indicated in WCAG 2.1, by scanning the source code and the content present in the respective monitored media. Wherever possible, monitoring takes place on multiple pages of the same website and on multiple websites of a PA. {{doubleBreak}} The use of an automated system allows for monitoring to be carried out more closely over time and for the accessibility of an ever-increasing number of websites to be verified; the set of domains on which monitoring takes place is constantly enriched and revised, to provide the most complete, correct and up-to-date representation of the digital accessibility status of Public Administrations. {{break}} In this way, a very rich",
-    "moniMainCard.opendataLink": "heritage of data",
-    "moniMainCard.descrSemp3":
-      " is generated, which for the first time in Italy all citizens can consult and which PAs can use to make their services increasingly usable and inclusive.",
+      " in an automated manner on 31 of the 50 success criteria indicated in WCAG 2.1, by scanning the source code and the content present in the respective monitored media. {{doubleBreak}} The use of an automated system made it possible to carry out monitoring at shorter intervals.",
     "moniMainCard.descrAppr1":
       "Every year AgID also conducts in-depth monitoring on a representative sample of websites, apps and related PDF documents of Public Administrations. {{break}} The monitoring is carried out by a group of accessibility experts, referring to the technical standard ",
     "moniMainCard.descrAppr2": "which incorporates the ",
     "moniMainCard.wcagText": "WCAG 2.1 guidelines",
     "moniMainCard.wcagLink": "https://www.w3.org/TR/WCAG21/",
     "moniMainCard.descrAppr3":
-      "Experts check all 50 Level A and AA success criteria for websites, all 45 Level A and AA success criteria for PDF documents, and all 117 criteria applicable to apps. They do this using a variety of tools and methodologies, such as screen readers, keyboard navigation, and source code analysis. {{break}} Experts check the website manually, which allows them to also evaluate criteria that cannot currently be checked automatically. {{break}} In-depth monitoring is performed annually, between January 1st and December 22nd, as required by the ",
+      "Experts check all 50 Level A and AA success criteria for websites, all 45 Level A and AA success criteria for PDF documents, and all 117 criteria applicable to apps. They do this using a variety of tools and methodologies, such as screen readers, keyboard navigation, and source code analysis. {{break}} The experts carry out the checks manually, which allows them to also evaluate criteria that cannot currently be checked automatically. {{break}} In-depth monitoring is performed annually, between January 1st and December 22nd, as required by the ",
     "moniMainCard.direttiva": "EU Directive 2016/2102",
     "moniMainCard.direttivaLink":
       "https://eur-lex.europa.eu/EN/legal-content/summary/accessibility-of-public-sector-websites-and-mobile-apps.html",

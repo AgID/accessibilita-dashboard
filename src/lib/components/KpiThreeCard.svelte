@@ -2,6 +2,8 @@
   import { t } from "../utils/i18n";
   interface Props {
     periodoMonitoraggio?: string;
+    // Chiave della traduzione per l'etichetta del periodo (es. "Periodo di monitoraggio PNRR: ").
+    periodoLabelKey?: string;
     firstImg?: string;
     firstLabel?: string;
     firstKpi?: string;
@@ -15,6 +17,7 @@
 
   let {
     periodoMonitoraggio = "",
+    periodoLabelKey = "layout.periodoMonitoraggio",
     firstImg = "",
     firstLabel = "",
     firstKpi = "",
@@ -30,7 +33,7 @@
 <div class="card-box m-0 pt-5 pb-4">
   <div class="px-3 ms-xl-3 me-xl-3">
     <p class="periodoLabel mb-4">
-      {$t("layout.periodoMonitoraggio")}
+      {$t(periodoLabelKey)}
       <span class="periodoDate">
         {periodoMonitoraggio}
       </span>

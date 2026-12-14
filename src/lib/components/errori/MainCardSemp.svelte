@@ -48,6 +48,14 @@
             <h2 class="h3 mb-4">
               {$t("erroriMain.subtitleSemp")}
             </h2>
+            <div class="callout mt-4 mb-4" role="note">
+              <div class="callout-title">
+                <Icon name="it it-info-circle" ariaHidden={true} />
+                {$t("moniMainCard.notaTitolo")}
+              </div>
+              <p>{$t("moniMainCard.nota1")}</p>
+              <p class="mb-0">{$t("moniMainCard.nota2")}</p>
+            </div>
             <p>
               {$t("erroriMain.descrSemp1")}
               <a

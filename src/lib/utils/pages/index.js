@@ -8,7 +8,7 @@ export default {
       "Il monitoraggio avviene in forma semplificata e in forma approfondita. {{doubleBreak}} Il ",
     "homepage.monitoraggioSempLink": "monitoraggio semplificato",
     "homepage.monitoraggioParagraphPt2a":
-      " riguarda i siti web e i documenti PDF delle Pubbliche Amministrazioni. È realizzato ogni tre mesi attraverso ",
+      " riguarda i siti web e i documenti PDF delle Pubbliche Amministrazioni. Durante la Misura PNRR 1.4.2, fino al 30 giugno 2025, è stato realizzato ogni tre mesi attraverso ",
     "homepage.monitoraggioParagraphPt2b":
       " - Multiguideline Accessibility and Usability Validation Environment, un sistema automatizzato sviluppato dal Consiglio Nazionale delle Ricerche. {{doubleBreak}} Il ",
     "homepage.monitoraggioAppLink": "monitoraggio approfondito",
@@ -29,7 +29,7 @@ export default {
     "homepage.erroriParagraph3":
       "La norma tecnica UNI EN 301 549 incorpora le ",
     "homepage.erroriParagraph4":
-      " - Web Content Accessibility Guidelines, linee guida internazionali per creare siti web, documenti PDF e app accessibili da chiunque. {{doubleBreak}} Le WCAG sono pubblicate dal World Wide Web Consortium (W3C) e individuano dei criteri di successo da soddisfare, per i livelli di conformità A, AA e AAA. {{doubleBreak}} La legge italiana prescrive di rispettare i criteri di livello A e AA, che per i siti web sono 50. Il sistema automatizzato MAUVE++ analizza automaticamente {{totErrori}} di questi 50 criteri di successo obbligatori.",
+      " - Web Content Accessibility Guidelines, linee guida internazionali per creare siti web, documenti PDF e app accessibili da chiunque. {{doubleBreak}} Le WCAG sono pubblicate dal World Wide Web Consortium (W3C) e individuano dei criteri di successo da soddisfare, per i livelli di conformità A, AA e AAA. {{doubleBreak}} La legge italiana prescrive di rispettare i criteri di livello A e AA, che per i siti web sono 50. Durante la Misura PNRR 1.4.2 il sistema automatizzato MAUVE++ ha analizzato automaticamente {{totErrori}} di questi 50 criteri di successo obbligatori.",
     "homepage.erroriWCAGLink": "https://www.w3.org/Translations/WCAG21-it/",
     "homepage.dichiarazioniAGIDlink":
       "https://www.agid.gov.it/it/design-servizi/accessibilita/dichiarazione-accessibilita",
@@ -68,28 +68,28 @@ export default {
       "Monitoring takes place in a simplified and in-depth form. {{doubleBreak}} The ",
     "homepage.monitoraggioSempLink": "simplified monitoring",
     "homepage.monitoraggioParagraphPt2a":
-      " concerns the websites and PDF documents of the Public Administrations. It is carried out every three months through ",
+      " concerns the websites and PDF documents of the Public Administrations. Under PNRR Measure 1.4.2, until 30 June 2025, it was carried out every three months through ",
     "homepage.monitoraggioParagraphPt2b":
       " - Multiguideline Accessibility and Usability Validation Environment, an automated system developed by the National Research Council. {{doubleBreak}} The ",
     "homepage.monitoraggioAppLink": "in-depth monitoring",
     "homepage.monitoraggioParagraphPt3":
-      "is conducted every year, manually, by a group of accessibility experts. It concerns websites, PDF documents and PA apps and is carried out using multiple tools and methodologies, with an accurate analysis of the code web and the use of assistive technologies.",
+      "is conducted every year, manually, by a group of accessibility experts. It concerns websites, PDF documents and PA apps and is carried out using multiple tools and methodologies, with an accurate analysis of the web code and the use of assistive technologies.",
     "homepage.monitoraggioCardTitle": "Web pages evaluated",
     "homepage.monitoraggioCard3Title": "Evaluated websites",
     "homepage.monitoraggioCard2Title": "PDF documents evaluated",
     "homepage.erroriTitle": "Accessibility errors",
     "homepage.erroriSubtitle":
-      "Monitoring accessibility allows you to identify the most frequent errors and introduce corrective measuress",
+      "Monitoring accessibility allows you to identify the most frequent errors and introduce corrective measures",
     "homepage.erroriParagraph1":
       "Accessibility errors on websites, PDF documents and apps are identified through simplified monitoring and in-depth monitoring, taking into account the requirements of the technical standard",
     "homepage.erroriParagraph2": " referred to in the ",
     "homepage.erroriDirettiva": "European Directive 2016/2102",
     "homepage.erroriDirettivaLink":
-      "https://eur-lex.europa.eu/IT/legal-content/summary/accessibility-of-public-sector-websites-and-mobile-apps.html",
+      "https://eur-lex.europa.eu/EN/legal-content/summary/accessibility-of-public-sector-websites-and-mobile-apps.html",
     "homepage.erroriParagraph3":
       "The technical standard UNI EN 301 549 incorporates the ",
     "homepage.erroriParagraph4":
-      " - Web Content Accessibility Guidelines, international guidelines for creating websites, PDF documents and apps accessible by anyone. {{doubleBreak}} The WCAG are published by the World Wide Web Consortium (W3C) and identify criteria successful to satisfy, for the A, AA and AAA compliance levels. {{doubleBreak}} Italian law requires compliance with the A and AA level criteria, which for websites are 50. The MAUVE++ automated system automatically analyzes {{totErrori}} of these 50 mandatory success criteria.",
+      " - Web Content Accessibility Guidelines, international guidelines for creating websites, PDF documents and apps accessible by anyone. {{doubleBreak}} The WCAG are published by the World Wide Web Consortium (W3C) and identify success criteria to be met, for the A, AA and AAA compliance levels. {{doubleBreak}} Italian law requires compliance with the A and AA level criteria, which for websites are 50. During PNRR Measure 1.4.2, the MAUVE++ automated system automatically analyzed {{totErrori}} of these 50 mandatory success criteria.",
     "homepage.erroriWCAGLink": "https://www.w3.org/TR/WCAG21/",
     "homepage.dichiarazioniAGIDlink":
       "https://www.agid.gov.it/en/design-servizi/web-accessibility",
@@ -109,7 +109,7 @@ export default {
     "homepage.obiettiviLink": "accessibility objectives",
     "homepage.obiettiviParagraph2":
       " indicate how a PA intends to improve the accessibility of the web services and apps it owns, to ensure that they can be used by anyone effectively, fairly and without discrimination. {{doubleBreak}} Accessibility objectives are published by PAs by March 31st of each year",
-    "homepage.obiettiviDecreto": "Legislative Decree no. 179/2012",
+    "homepage.obiettiviDecreto": "Decree-Law no. 179/2012",
     "homepage.obiettiviParagraph3":
       " and also include interventions to improve work organization and staff training.",
     "homepage.obiettiviCardTitle":

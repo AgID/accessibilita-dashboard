@@ -121,7 +121,7 @@
     {#if periodoMonitoraggio}
       <div class="d-inline-block px-2 px-xl-3">
         <p class="periodoLabel mb-4">
-          {$t("layout.periodoMonitoraggio")}
+          {$t("layout.periodoMonitoraggioPnrr")}
           <span class="periodoDate">
             {periodoMonitoraggio}
           </span>
@@ -148,6 +148,7 @@
 {#if !loading}
   <div class="show-mobile">
     <DataTable
+      periodoLabelKey="layout.periodoMonitoraggioPnrr"
       {columns}
       rows={response?.data}
       title={$t("moniPDFChart.title")}

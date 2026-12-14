@@ -595,6 +595,7 @@
       didascalia={true}
       defaultSortBy="perc_errori_su_tot_errori"
       periodoMonitoraggio={pm(response?.intestazione?.periodo_monitoraggio)}
+      periodoLabelKey="layout.periodoMonitoraggioPnrr"
     >
       {#snippet didascaliaSlot()}
         <div class="didascalia">
