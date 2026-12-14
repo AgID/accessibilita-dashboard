@@ -13,7 +13,7 @@ export default {
     "dicTemaTable.title":
       "Accessibility statements for institutional and thematic websites",
     "dicTemaTable.description":
-      "The table lists the Regions and autonomous Provinces and shows, for each of them, the total number of accessibility statements published within the current year. {{break}} The two columns below report the data dividing it between the accessibility statements relating to thematic websites and the accessibility statements relating to institutional websites.",
+      "The table lists the Regions and autonomous Provinces and shows, for each of them, the total number of accessibility statements published within the current year. {{break}} The next two columns break this figure down into the accessibility statements relating to thematic websites and the accessibility statements relating to institutional websites.",
     "dicTemaTable.regione": "Region or Autonomous Province",
     "dicTemaTable.totale": "Accessibility statements published",
     "dicTemaTable.numeroTema": "Thematic websites statements",

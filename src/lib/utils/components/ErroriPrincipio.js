@@ -5,6 +5,6 @@ export default {
   },
   en: {
     "erroriPrincipio.title": "Errors detected in websites for accessibility principle",
-    "erroriPrincipio.description": "The graph shows the four accessibility principles (Perceivable, Usable, Understandable and Robust) and the percentage of errors automatically detected by MAUVE++ in PA websites for each principle, in the monitoring quarter. {{break}} The accessibility principles are defined by WCAG 2.1.",
+    "erroriPrincipio.description": "The graph shows the four accessibility principles (Perceivable, Operable, Understandable and Robust) and the percentage of errors automatically detected by MAUVE++ in PA websites for each principle, in the monitoring quarter. {{break}} The accessibility principles are defined by WCAG 2.1.",
   },
 };

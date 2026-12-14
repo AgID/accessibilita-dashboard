@@ -26,7 +26,7 @@ export default {
       "PAs are required to publish, by March 31 of each year, the accessibility objectives for the current year and the implementation status of the Plan for the use of teleworking, as established in the ",
     "obiMainCard.lineeGuidaAcc": "Guidelines on the accessibility of IT tools",
     "obiMainCard.paragraph1b": " and in the ",
-    "obiMainCard.decretoText": "Legislative Decree no. 179/2012",
+    "obiMainCard.decretoText": "Decree-Law no. 179/2012",
     "obiMainCard.paragraph2":
       "Each PA compiles the objectives listed for six lines of intervention: workstations, thematic websites, intranet site, institutional website, training, work organization. AgID provides PAs with the ",
     "obiMainCard.paragraph3": "tool to compile the ",

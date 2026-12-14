@@ -19,7 +19,7 @@ export default {
       "The table shows the percentage of manually monitored apps, broken down by operating system.",
     "moniAPPChart.learnMore": "Learn more about the data by error type",
     "moniAPPChart.os": "Operating System",
-    "moniAPPChart.numero": "Apps evauated",
+    "moniAPPChart.numero": "Apps evaluated",
     "moniAPPChart.label": "Monitored apps: ",
 
   },

@@ -129,7 +129,7 @@
                   >
                   <svg
                     class="icon ms-md-2"
-                    aria-label="espandi"
+                    aria-label={$t("layout.espandi")}
                     style="width: 24px;height: 24px;color:white"
                   >
                     <use
@@ -182,7 +182,7 @@
                 type="button"
                 aria-controls="nav1"
                 aria-expanded={showDrawer}
-                aria-label="Mostra/Nascondi la navigazione"
+                aria-label={$t("layout.mostraNascondiNav")}
                 onclick={() => (showDrawer = true)}
                 bind:this={firstElement}
               >
@@ -213,7 +213,7 @@
                       <img
                         class="my-4 mx-3"
                         src="/logo/Logo Dash Ext ITA.svg"
-                        alt="Logo del sito web Monitoraggio Accessibilità"
+                        alt={$t("layout.logoAlt")}
                         height="44"
                       />
                     </a>
@@ -609,7 +609,7 @@
                     type="button"
                     id="close-ham"
                     class="btn p-2"
-                    aria-label="Chiudi"
+                    aria-label={$t("layout.chiudi")}
                     onclick={closeDrawer}
                     bind:this={lastElement}
                     ><Icon name="it it-close-big" variant="white" size="32px"

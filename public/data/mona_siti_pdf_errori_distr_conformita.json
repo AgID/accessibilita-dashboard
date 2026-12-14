@@ -9,7 +9,7 @@
     {
       "num_perc_errori": 25.066844919786096257,
       "cod_livello_conformita": "A",
-      "des_success_criteria_en": "10.2.4.2 Page Titled",
+      "des_success_criteria_en": "10.2.4.2 Document Titled",
       "des_success_criteria_it": "10.2.4.2 Titolazione del documento"
     },
     {
@@ -21,7 +21,7 @@
     {
       "num_perc_errori": 9.157754010695187166,
       "cod_livello_conformita": "A",
-      "des_success_criteria_en": "10.3.1.1 Language of Page",
+      "des_success_criteria_en": "10.3.1.1 Language of Document",
       "des_success_criteria_it": "10.3.1.1 Lingua del documento"
     },
     {
