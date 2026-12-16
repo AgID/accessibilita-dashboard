@@ -8,7 +8,7 @@ export default {
       "Gli indicatori per l’analisi automatica dell’accessibilità sono strutturati sulla base della conformità alle prescrizioni contenute nella norma tecnica",
     "erroriMain.descrSemp2": ", che incorpora le ",
     "erroriMain.descrSemp3":
-      "MAUVE++ analizza automaticamente la ricorrenza degli errori su {{numero}} dei 50 criteri di successo obbligatori per legge e supporta la validazione delle linee guida WCAG 2.1.",
+      "Durante la Misura PNRR 1.4.2, MAUVE++ ha analizzato automaticamente la ricorrenza degli errori su {{numero}} dei 50 criteri di successo obbligatori per legge, supportando la validazione delle linee guida WCAG 2.1.",
     "erroriMain.subtitleApprMain":
       "Gli errori di accessibilità rilevati nel controllo manuale dei siti web",
     "erroriMain.descrApprMain1":
@@ -41,7 +41,7 @@ export default {
       "The indicators for automatic accessibility analysis are structured on the basis of compliance with the requirements contained in the technical standard",
     "erroriMain.descrSemp2": ", that incorporates the ",
     "erroriMain.descrSemp3":
-      "MAUVE++ automatically analyzes the occurrence of errors on {{numero}} of the 50 legally required success criteria and supports validation against WCAG 2.1 guidelines.",
+      "During PNRR Measure 1.4.2, MAUVE++ automatically analyzed the occurrence of errors on {{numero}} of the 50 legally required success criteria, supporting validation against WCAG 2.1 guidelines.",
     "erroriMain.subtitleApprMain":
       "Accessibility errors detected in manual website checks",
     "erroriMain.descrApprMain1":

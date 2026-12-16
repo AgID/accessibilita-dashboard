@@ -31,10 +31,10 @@ export default {
     "guida.subtitlevocemenu": "La voce di menu si articola in",
     "guida.monitoraggioparagraph2a": "Monitoraggio semplificato: ",
     "guida.monitoraggioparagraph2b":
-      "la pagina fornisce informazioni relative all’attività di monitoraggio semplificato condotto da AgID sui siti web delle Pubbliche Amministrazioni tramite l’utilizzo del validatore MAUVE++, realizzato in collaborazione con il CNR, per effettuare l’analisi automatizzata di siti web e documenti PDF. Le informazioni includono la frequenza del monitoraggio e il numero di criteri di successo WCAG 2.1 che possono essere valutati automaticamente.{{break}} I dati relativi al monitoraggio semplificato possono inoltre essere scaricati in formato CSV e PDF.",
+      "la pagina fornisce informazioni relative all’attività di monitoraggio semplificato condotto da AgID durante la Misura PNRR 1.4.2 sui siti web delle Pubbliche Amministrazioni tramite l’utilizzo del validatore MAUVE++, realizzato in collaborazione con il CNR, per effettuare l’analisi automatizzata di siti web e documenti PDF. Le informazioni includono la frequenza del monitoraggio e il numero di criteri di successo WCAG 2.1 che possono essere valutati automaticamente.{{break}} I dati relativi al monitoraggio semplificato possono inoltre essere scaricati in formato CSV e PDF.",
     "guida.monitoraggioparagraph3a": "Monitoraggio approfondito: ",
     "guida.monitoraggioparagraph3b":
-      ": la pagina fornisce informazioni relative all’attività di monitoraggio approfondito condotto da AgID tramite un gruppo di esperti di accessibilità su un campione di siti web, app e documenti PDF delle Pubbliche Amministrazioni.{{break}} Le informazioni includono la frequenza del monitoraggio e il numero di criteri WCAG 2.1 valutati manualmente per ciascun oggetto di monitoraggio.{{break}} I dati relativi al monitoraggio approfondito possono inoltre essere scaricati in formato CSV e PDF.",
+      "La pagina fornisce informazioni relative all’attività di monitoraggio approfondito condotto da AgID tramite un gruppo di esperti di accessibilità su un campione di siti web, app e documenti PDF delle Pubbliche Amministrazioni.{{break}} Le informazioni includono la frequenza del monitoraggio e il numero di criteri WCAG 2.1 valutati manualmente per ciascun oggetto di monitoraggio.{{break}} I dati relativi al monitoraggio approfondito possono inoltre essere scaricati in formato CSV e PDF.",
     "guida.errorititle": "Errori",
     "guida.erroriparagraph1a": "Errori monitoraggio semplificato: ",
     "guida.erroriparagraph1b":
@@ -81,7 +81,7 @@ export default {
     "guida.obiettivilisttitle":
       "La pagina in particolare riporta informazioni su: ",
     "guida.obiettivilist":
-      "Enti che hanno pubblicato almeno un obiettivo nell’anno con aggiornamento su base trimestrale; {{newLi}} Trend di pubblicazione degli obiettivi di accessibilità; {{newLi}} Distribuzione degli obiettivi di accessibilità pubblicati per linea di intervento; {{newLi}} L’elenco delle Regioni e delle Province autonome mostrando il numero delle Pubbliche Amministrazioni censite sul IPA, il numero degli obiettivi di accessibilità e il rapporto percentuale tra questi due dati.",
+      "Enti che hanno pubblicato almeno un obiettivo nell’anno con aggiornamento annuale; {{newLi}} Trend di pubblicazione degli obiettivi di accessibilità; {{newLi}} Distribuzione degli obiettivi di accessibilità pubblicati per linea di intervento; {{newLi}} L’elenco delle Regioni e delle Province autonome mostrando il numero delle Pubbliche Amministrazioni censite sul IPA, il numero degli obiettivi di accessibilità e il rapporto percentuale tra questi due dati.",
     "guida.progettotitle": "Il progetto",
     "guida.progettoparagraphlist1a": "Il progetto di monitoraggio: ",
     "guida.progettoparagraphlist1b":
@@ -213,7 +213,7 @@ export default {
     "guida.paragraph1b":
       "AgID conducts the monitoring based on the tasks assigned by ",
     "guida.link1Text": "Law No. 4/2004",
-    "guida.paragraph1c": "and the action line of the Measure ",
+    "guida.paragraph1c": "and is an action line of the Measure ",
     "guida.link2Text": "PNRR 1.4.2 “Citizen inclusion”",
     "guida.paragraph1d": " under which the website was developed.",
     "guida.subtitle2": "Website structure",
@@ -230,7 +230,7 @@ export default {
     "guida.subtitlevocemenu": "The menu item is divided into:",
     "guida.monitoraggioparagraph2a": "Simplified monitoring: ",
     "guida.monitoraggioparagraph2b":
-      "This page provides information about the simplified monitoring activity carried out by AgID on the websites of Public Administrations using the MAUVE++ validator, developed in collaboration with CNR, to perform automated analysis of websites and PDF documents. It includes information on monitoring frequency and the number of WCAG 2.1 success criteria that can be evaluated automatically.{{break}} The monitoring data can also be downloaded in CSV and PDF formats.",
+      "This page provides information about the simplified monitoring activity carried out by AgID during PNRR Measure 1.4.2 on the websites of Public Administrations using the MAUVE++ validator, developed in collaboration with CNR, to perform automated analysis of websites and PDF documents. It includes information on monitoring frequency and the number of WCAG 2.1 success criteria that can be evaluated automatically.{{break}} The monitoring data can also be downloaded in CSV and PDF formats.",
     "guida.monitoraggioparagraph3a": "In-depth monitoring: ",
     "guida.monitoraggioparagraph3b":
       "This page provides information about the in-depth monitoring activity conducted by AgID with a group of accessibility experts on a sample of websites, apps, and PDF documents of Public Administrations.{{break}} It includes information on monitoring frequency and the number of WCAG 2.1 success criteria manually evaluated for each monitored item. {{break}} The data related to in-depth monitoring can also be downloaded in CSV and PDF formats.",
@@ -261,7 +261,7 @@ export default {
     "guida.dichiarazionisublisttitle1":
       "The section dedicated to institutional websites includes information on:",
     "guida.dichiarazionilist1":
-      "Institutional websites that have published at least one statement since 2020; {{newLi}} The total number of institutional websites registered in the IPA Index (Public Administration Digital Home Index) from the previous year; {{newLi}} Institutional websites in the IPA Index that published a statement in the previous year; {{newLi}} Distribution of self-assessment outcomes in accessibility statements and the number of institutional websites for each outcome; {{newLi}} A list of Italian regions and autonomous provinces showing the number of institutional websites in the IPA Index and those that published an accessibility statement by September 23 of the current year.",
+      "Institutional websites that have published at least one statement since 2020; {{newLi}} The total number of institutional websites registered in the IPA Index (Public Administration Digital Home Index) from the previous year; {{newLi}} Institutional websites in the IPA Index that published a statement in the previous year; {{newLi}} Distribution of self-assessment outcomes in accessibility statements and the number of institutional websites for each outcome; {{newLi}} A list of Italian regions and autonomous provinces showing the number of institutional websites in the IPA Index and the number of institutional websites that published at least one accessibility statement by September 23 of the current year.",
     "guida.dichiarazionisublisttitle2":
       "The section dedicated to thematic websites includes information on:",
     "guida.dichiarazionilist2":
@@ -279,7 +279,7 @@ export default {
       "This page introduces accessibility goals as a tool for planning interventions to improve the digital accessibility of Public Administration services.",
     "guida.obiettivilisttitle": "It includes information on:",
     "guida.obiettivilist":
-      "Entities that have published at least one goal within the year, updated quarterly; {{newLi}} Trend of accessibility goal publication; {{newLi}} Distribution of accessibility goals by intervention line; {{newLi}} A list of regions and autonomous provinces showing the number of Public Administrations registered in the IPA, the number of accessibility goals, and the percentage ratio between these two data.",
+      "Entities that have published at least one goal within the year, updated annually; {{newLi}} Trend of accessibility goal publication; {{newLi}} Distribution of accessibility goals by intervention line; {{newLi}} A list of regions and autonomous provinces showing the number of Public Administrations registered in the IPA, the number of accessibility goals, and the percentage ratio between these two data.",
     "guida.progettotitle": "The Project",
     "guida.progettoparagraphlist1a": "The monitoring project: ",
     "guida.progettoparagraphlist1b":
@@ -337,7 +337,7 @@ export default {
     "guida funzionalita.paragraph8":
       "The feedback section contains the form “Did you find this page useful?“ where you can send positive or negative feedback to AgID by selecting the appropriate radio button and clicking the “Send feedback“ button.",
     "guida.funzionalita.paragraph9":
-      "f you send positive feedback, a thank you message appears.",
+      "If you send positive feedback, a thank you message appears.",
     "guida.funzionalita.paragraph10":
       "If you send negative feedback, a pop-up opens where you can give more details, including answers to these questions:",
     "guida.funzionalita.list":
@@ -387,7 +387,7 @@ export default {
     "guida.scelta_lingua": "/guida-piattaforma/scelta-lingua-en.png",
     "guida.grafico": "/guida-piattaforma/grafico-en.png",
     "guida.tabella": "/guida-piattaforma/tabella-en.png",
-    "guida.pulsanti_download": "/guida-piattaforma/pulsanti-download-it.png",
+    "guida.pulsanti_download": "/guida-piattaforma/pulsanti-download-en.png",
     "guida.logo": "/guida-piattaforma/logo-en.png",
     "guida.menu": "/guida-piattaforma/menu-en.png",
     "guida.briciole-di-pane": "/guida-piattaforma/briciole-di-pane-en.png",

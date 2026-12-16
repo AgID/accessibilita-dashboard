@@ -83,6 +83,7 @@
         <div class="col-lg-5">
           <KpiThreeCard
             periodoMonitoraggio={monitoraggioDateFormatted}
+            periodoLabelKey="layout.periodoMonitoraggioPnrr"
             firstImg="globe"
             firstLabel={$t("homepage.monitoraggioCard3Title")}
             firstKpi={nf(sitiValutati)}
@@ -138,6 +139,7 @@
         <div class="col-12 pt-5">
           <KpiThreeCard
             periodoMonitoraggio={monitoraggioDateFormatted}
+            periodoLabelKey="layout.periodoMonitoraggioPnrr"
             firstImg="globe"
             firstLabel={$t("homepage.monitoraggioCard3Title")}
             firstKpi={nf(sitiValutati)}

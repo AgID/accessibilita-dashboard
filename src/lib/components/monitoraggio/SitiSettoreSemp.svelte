@@ -43,7 +43,7 @@
         {$t("moniCategoria.title")}
       </h3>
       <p class="periodoLabel pb-2 d-inline-block">
-        {$t("layout.periodoMonitoraggio")}
+        {$t("layout.periodoMonitoraggioPnrr")}
         <span class="periodoDate">
           {periodoMonitoraggio}
         </span>

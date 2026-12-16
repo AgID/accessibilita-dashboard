@@ -38,6 +38,7 @@
 
 {#if !loading}
   <DataTable
+    periodoLabelKey="layout.periodoMonitoraggioPnrr"
     {columns}
     rows={response?.data}
     title={$t("moniRegTable.title")}

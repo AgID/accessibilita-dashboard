@@ -597,6 +597,7 @@
     csvRows={response.data}
     defaultSortBy="perc_round"
     periodoMonitoraggio={pm(response?.intestazione?.periodo_monitoraggio)}
+    periodoLabelKey="layout.periodoMonitoraggioPnrr"
     title={$t("erroriTable.title")}
     searchingName={$t("erroriTable.titleSemp")}
     didascalia={true}
