@@ -1,0 +1,51 @@
+{
+  "profile": "tabular-data-package",
+  "name": "dichiarazioni-accessibilita",
+  "title": "Dichiarazioni di accessibilità",
+  "description": "Il dataset contiene le dichiarazioni di accessibilità pubblicate dalle pubbliche amministrazioni sulla piattaforma di AgID (form.agid.gov.it), una riga per ogni pubblicazione. Per ogni dichiarazione riporta il sito web o l'app a cui si riferisce, lo stato di conformità, il metodo di valutazione, la versione WCAG, i contenuti non accessibili con le motivazioni, il meccanismo di feedback e le altre informazioni del modulo, come inserite dall'ente. L'ente è indicato con il codice IPA. Ogni distribuzione contiene le dichiarazioni pubblicate in un anno, dal 24 settembre al 23 settembre successivo, data entro cui le dichiarazioni vanno pubblicate.",
+  "homepage": "https://monitoraggio.accessibilita.agid.gov.it/opendata/",
+  "keywords": [
+    "accessibilità",
+    "dichiarazione di accessibilità",
+    "siti web",
+    "app",
+    "WCAG",
+    "pubbliche amministrazioni"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribuzione 4.0 Internazionale"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Agenzia per l'Italia Digitale",
+      "path": "https://www.agid.gov.it/",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "dichiarazioni-accessibilita-2025-2026",
+      "path": "dichiarazioni-accessibilita-2025-2026.csv",
+      "title": "Dichiarazioni di accessibilità - dal 24/09/2025 al 23/09/2026",
+      "description": "Dichiarazioni di accessibilità pubblicate dal 24/09/2025 al 23/09/2026 compresi. Estrazione del 15/12/2026.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 27649942,
+      "hash": "sha256:e140aede53872b34b1cb94f742d857149b344789134c7a4ca063a0724260027a",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "dichiarazioni-accessibilita-schema.json"
+    }
+  ]
+}

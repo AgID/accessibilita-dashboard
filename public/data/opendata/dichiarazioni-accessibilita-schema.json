@@ -1,0 +1,358 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "title": "Dichiarazioni di accessibilità",
+  "description": "Struttura dei dataset delle dichiarazioni di accessibilità pubblicate sulla piattaforma https://form.agid.gov.it. Ogni dataset è l'elenco delle pubblicazioni effettuate dagli enti nell'anno, dal 24 settembre al 23 settembre successivo: una riga per ogni pubblicazione. Un ente può pubblicare più volte nell'anno, anche con lo stesso contenuto, quindi il dataset può contenere righe simili o identiche, che restano pubblicazioni distinte. Tutti i valori sono quelli dichiarati dagli enti, senza verifiche di coerenza: una dichiarazione può contenere risposte non coerenti fra loro, per esempio un indicatore che vale true senza la motivazione che lo accompagna. Vale per tutte le annualità. Nei testi sono tolti spazi e a capo iniziali e finali. Un campo vuoto ha il significato indicato nella descrizione della colonna.",
+  "primaryKey": "id_dichiarazione",
+  "missingValues": [
+    ""
+  ],
+  "fields": [
+    {
+      "name": "id_dichiarazione",
+      "title": "Identificativo della dichiarazione",
+      "type": "string",
+      "format": "uuid",
+      "description": "Identifica la singola pubblicazione. Non cambia fra un'estrazione e l'altra.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "codice_ipa_ente",
+      "title": "Codice IPA dell'ente",
+      "type": "string",
+      "description": "Codice dell'ente che dichiara nell'Indice dei domicili digitali della pubblica amministrazione (IPA). È la chiave per unire denominazione, tipologia, territorio e gli altri dati dell'ente, che si ottengono da IPA.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tipo_servizio",
+      "title": "Tipo di servizio digitale",
+      "type": "string",
+      "description": "Tipo di servizio a cui si riferisce la dichiarazione.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "Sito web",
+          "App"
+        ]
+      }
+    },
+    {
+      "name": "nome_servizio",
+      "title": "Nome del servizio",
+      "type": "string",
+      "description": "Nome del servizio come inserito dall'ente, senza spazi iniziali e finali. Gli indirizzi email sono sostituiti da «[email oscurata]».",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "indirizzo_servizio",
+      "title": "Indirizzo del servizio",
+      "type": "string",
+      "description": "Indirizzo del sito o dell'app come inserito dall'ente, quindi non sempre con lo schema https:// e in forme diverse (maiuscole, barra finale). Gli indirizzi email sono sostituiti da «[email oscurata]».",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "indirizzo_pagina_dichiarazione",
+      "title": "Pagina della dichiarazione",
+      "type": "string",
+      "format": "uri",
+      "description": "Pagina pubblica della singola dichiarazione sulla piattaforma, nella forma https://form.agid.gov.it/{ente}/{servizio}/{id_dichiarazione}. Le dichiarazioni di uno stesso servizio condividono la parte che precede l'ultimo segmento.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "data_pubblicazione_dichiarazione",
+      "title": "Data di pubblicazione della dichiarazione",
+      "type": "date",
+      "description": "Giorno di pubblicazione della dichiarazione, in ora italiana. Determina l'annualità a cui appartiene la riga.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "data_pubblicazione_servizio",
+      "title": "Data di pubblicazione del servizio",
+      "type": "date",
+      "description": "Data di messa online del servizio, come dichiarata dall'ente. Vuoto se l'ente non l'ha inserita, oppure se l'anno dichiarato è precedente al 1990 o successivo all'anno in cui termina l'annualità del dataset. Una data successiva alla pubblicazione della dichiarazione, entro quell'anno, resta come dichiarata.",
+      "constraints": {
+        "minimum": "1990-01-01"
+      }
+    },
+    {
+      "name": "stato_conformita",
+      "title": "Stato di conformità",
+      "type": "string",
+      "description": "Stato di conformità ai requisiti di accessibilità dichiarato dall'ente. Vuoto se la dichiarazione è stata pubblicata senza stato di conformità.",
+      "constraints": {
+        "enum": [
+          "Conforme",
+          "Parzialmente conforme",
+          "Non conforme"
+        ]
+      }
+    },
+    {
+      "name": "metodo_valutazione",
+      "title": "Metodo di valutazione",
+      "type": "string",
+      "description": "Come è stata valutata la conformità.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "Autovalutazione effettuata dall'ente",
+          "Valutazione effettuata da terzi",
+          "Valutazione allegati"
+        ]
+      }
+    },
+    {
+      "name": "versione_wcag",
+      "title": "Versione WCAG",
+      "type": "string",
+      "description": "Versione delle linee guida WCAG rispetto alla quale è stata valutata la conformità.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "WCAG 2.0",
+          "WCAG 2.1",
+          "WCAG 2.2"
+        ]
+      }
+    },
+    {
+      "name": "modello_agid",
+      "title": "Modello di autovalutazione AgID",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "La valutazione ha seguito il modello di autovalutazione di AgID.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "test_usabilita",
+      "title": "Test di usabilità",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "Sono stati effettuati test di usabilità.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "inosservanza",
+      "title": "Contenuti non accessibili per inosservanza",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "L'ente dichiara contenuti non accessibili per inosservanza della normativa.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "inosservanza_motivazione",
+      "title": "Motivazione dell'inosservanza",
+      "type": "string",
+      "description": "Testo libero: contenuti non accessibili e motivazione. Vuoto se l'ente non l'ha scritta, anche quando inosservanza vale true. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "onere_sproporzionato",
+      "title": "Contenuti non accessibili per onere sproporzionato",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "L'ente dichiara contenuti non accessibili perché renderli accessibili costituirebbe un onere sproporzionato.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "onere_sproporzionato_motivazione",
+      "title": "Motivazione dell'onere sproporzionato",
+      "type": "string",
+      "description": "Testo libero: contenuti interessati e motivazione. Vuoto se l'ente non l'ha scritta, anche quando onere_sproporzionato vale true. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "contenuti_fuori_ambito",
+      "title": "Contenuti fuori dall'ambito della normativa",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "L'ente dichiara contenuti che non rientrano nell'ambito di applicazione della normativa.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "contenuti_fuori_ambito_descrizione",
+      "title": "Contenuti fuori ambito",
+      "type": "string",
+      "description": "Testo libero: contenuti esclusi dall'ambito della normativa. Vuoto se l'ente non l'ha scritto. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "alternative_accessibili",
+      "title": "Alternative accessibili",
+      "type": "string",
+      "description": "Testo libero: alternative accessibili offerte per i contenuti non accessibili. Vuoto se l'ente non l'ha scritto. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "meccanismo_feedback",
+      "title": "Meccanismo di feedback",
+      "type": "string",
+      "description": "Testo libero: come segnalare all'ente i problemi di accessibilità. Vuoto se l'ente non l'ha scritto. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»: il recapito completo è sulla pagina della dichiarazione e, quando l'ente l'ha indicato, in link_meccanismo_feedback."
+    },
+    {
+      "name": "link_meccanismo_feedback",
+      "title": "Collegamento al meccanismo di feedback",
+      "type": "string",
+      "description": "Indirizzo del meccanismo di feedback come inserito dall'ente: una pagina web, un indirizzo email o un collegamento mailto:, quindi non sempre con lo schema https://. Gli indirizzi email non sono oscurati. Vuoto se l'ente non l'ha inserito. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte."
+    },
+    {
+      "name": "cms",
+      "title": "CMS",
+      "type": "string",
+      "description": "Content management system usato per il sito. Vuoto per le app, per le quali la domanda non è posta.",
+      "constraints": {
+        "enum": [
+          "Nessuno",
+          "Drupal",
+          "WordPress",
+          "Joomla",
+          "Plone",
+          "Liferay",
+          "Altro"
+        ]
+      }
+    },
+    {
+      "name": "cms_nota",
+      "title": "CMS indicato dall'ente",
+      "type": "string",
+      "description": "CMS indicato dall'ente quando cms vale «Altro». Vuoto negli altri casi, e anche con «Altro» se l'ente non l'ha scritto. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "framework",
+      "title": "Framework",
+      "type": "string",
+      "description": "Framework usato per l'app. Vuoto per i siti web, per i quali la domanda non è posta.",
+      "constraints": {
+        "enum": [
+          "Nessuno",
+          "React-native",
+          "Xamarin",
+          "Altro"
+        ]
+      }
+    },
+    {
+      "name": "framework_nota",
+      "title": "Framework indicato dall'ente",
+      "type": "string",
+      "description": "Framework indicato dall'ente quando framework vale «Altro». Vuoto negli altri casi, e anche con «Altro» se l'ente non l'ha scritto. Vuoto anche quando l'ente ha riempito il campo con un valore privo di contenuto: solo segni di punteggiatura, una sola lettera o cifra, «xxx». Le abbreviazioni con un significato, come «N/A», «N.D.» o «TBD», restano come scritte. Gli indirizzi email sono sostituiti da «[email oscurata]»."
+    },
+    {
+      "name": "sistema_operativo",
+      "title": "Sistema operativo",
+      "type": "string",
+      "description": "Sistema operativo dell'app. Vuoto per i siti web, per i quali la domanda non è posta.",
+      "constraints": {
+        "enum": [
+          "iOS",
+          "Android"
+        ]
+      }
+    },
+    {
+      "name": "dipendenti_con_disabilita",
+      "title": "Dipendenti con disabilità",
+      "type": "integer",
+      "description": "Numero di dipendenti con disabilità dell'ente, come dichiarato. È un dato dell'ente, non del singolo sito o della singola app: il modulo lo propone con il valore dell'ultima dichiarazione pubblicata dall'ente, che a ogni dichiarazione lo conferma o lo modifica. Dichiarazioni dello stesso ente possono quindi riportare valori diversi.",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "postazioni_per_dipendenti_con_disabilita",
+      "title": "Postazioni per dipendenti con disabilità",
+      "type": "integer",
+      "description": "Numero di postazioni di lavoro per dipendenti con disabilità, come dichiarato. È un dato dell'ente, non del singolo sito o della singola app: il modulo lo propone con il valore dell'ultima dichiarazione pubblicata dall'ente, che a ogni dichiarazione lo conferma o lo modifica. Dichiarazioni dello stesso ente possono quindi riportare valori diversi.",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "responsabile_previsto",
+      "title": "Responsabile dei processi di inserimento delle persone con disabilità previsto",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "Risposta dell'ente alla domanda «È previsto il Responsabile dei processi di inserimento delle persone con disabilità?». La figura è prevista dall'articolo 39-ter del Decreto Legislativo 30 marzo 2001, n. 165, per le amministrazioni con più di 200 dipendenti. È un dato dell'ente, non del singolo sito o della singola app: il modulo lo propone con il valore dell'ultima dichiarazione pubblicata dall'ente, che a ogni dichiarazione lo conferma o lo modifica. Dichiarazioni dello stesso ente possono quindi riportare valori diversi.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "responsabile_nominato",
+      "title": "Responsabile dei processi di inserimento delle persone con disabilità nominato",
+      "type": "boolean",
+      "trueValues": [
+        "true"
+      ],
+      "falseValues": [
+        "false"
+      ],
+      "description": "Risposta dell'ente alla domanda «È stato nominato il Responsabile dei processi di inserimento delle persone con disabilità?», la figura prevista dall'articolo 39-ter del Decreto Legislativo 30 marzo 2001, n. 165. È un dato dell'ente, non del singolo sito o della singola app: il modulo lo propone con il valore dell'ultima dichiarazione pubblicata dall'ente, che a ogni dichiarazione lo conferma o lo modifica. Dichiarazioni dello stesso ente possono quindi riportare valori diversi.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "percentuale_spesa_accessibilita",
+      "title": "Percentuale di spesa per l'accessibilità prevista nel bilancio",
+      "type": "number",
+      "description": "Percentuale del bilancio dell'ente prevista per la spesa in materia di accessibilità, come dichiarata. Vuoto se l'ente non l'ha inserita. È un dato dell'ente, non del singolo sito o della singola app: il modulo lo propone con il valore dell'ultima dichiarazione pubblicata dall'ente, che a ogni dichiarazione lo conferma o lo modifica. Dichiarazioni dello stesso ente possono quindi riportare valori diversi.",
+      "constraints": {
+        "minimum": 0,
+        "maximum": 100
+      }
+    }
+  ]
+}
