@@ -7,8 +7,8 @@ export default {
     },
     en: {
       "homeMain.title": "We monitor the digital accessibility of Public Administrations",
-      "homeMain.subtitle1": 'AgID, Agency for Digital Italy, monitors the accessibility of PA websites, PDF documents and apps to make them more usable and inclusive. {{break}} A task assigned to her by',
-      "homeMain.subtitle2": 'and an action line of measure',
+      "homeMain.subtitle1": 'AgID, Agency for Digital Italy, monitors the accessibility of PA websites, PDF documents and apps to make them more usable and inclusive. {{break}} A task assigned to it by',
+      "homeMain.subtitle2": 'and an action line of the measure',
       "homeMain.subtitleExtLink": "Law no. 4/2004"
     },
   };

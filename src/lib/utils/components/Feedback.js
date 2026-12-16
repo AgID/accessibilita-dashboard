@@ -10,7 +10,7 @@ export default {
     "feedback.subtitle":
       "Aiutaci a migliorare la pagina con qualche dettaglio in più",
     "feedback.description":
-      "Le seguenti informazioni sono raccolte in forma anonima e ci aiutano a capire come migliroare la tua esperienza e l’esposizione dei dati senza trattare dati personali.",
+      "Le seguenti informazioni sono raccolte in forma anonima e ci aiutano a capire come migliorare la tua esperienza e l’esposizione dei dati senza trattare dati personali.",
     "feedback.questionOne": "Chi sei?",
     "feedback.oneFirst": "Pubblica amministrazione",
     "feedback.oneSecond": "Cittadino",

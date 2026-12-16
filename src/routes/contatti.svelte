@@ -8,6 +8,6 @@
   <title>{$t("contattaci.pagename")}</title>
 </svelte:head>
 
-<section aria-label="Sezione contatti">
+<section aria-label={$t("layout.sezioneContatti")}>
   <ContattiMain />
 </section>

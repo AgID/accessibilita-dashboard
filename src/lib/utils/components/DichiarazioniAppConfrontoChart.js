@@ -16,7 +16,7 @@ export default {
       "The graph shows the two main operating systems, Android and iOS, and shows for each system the number of accessibility statements published by PAs for the apps they own.",
     "dicAppPie.tableDescription":
       "The table shows the two main operating systems, Android and iOS, and shows for each system the number of accessibility statements published by PAs for the apps they own.",
-    "dicAppPie.os": "Operating sistem",
+    "dicAppPie.os": "Operating system",
     "dicAppPie.numero": "Published statements",
   },
 };

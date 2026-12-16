@@ -5,7 +5,7 @@ export default {
     "obiLineChart.descriptionTable": "La tabella riporta l’andamento, nel corso degli anni, del numero degli obiettivi di accessibilità pubblicati dalle PA per i loro siti web e app. L’aumento delle pubblicazioni degli obiettivi mette in risalto l’impegno delle PA per rendere le informazioni fruibili a tutti senza discriminazioni e i servizi digitali più efficienti.",
     "obiLineChart.label": "Obiettivi",
     "obiLineChart.anno": "Anno",
-    "obiLineChart.numero": "Obiettivi di accessibiltà",
+    "obiLineChart.numero": "Obiettivi di accessibilità",
   },
   en: {
     "obiLineChart.title": "Accessibility objectives publication trend",

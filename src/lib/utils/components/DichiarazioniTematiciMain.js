@@ -9,7 +9,7 @@ export default {
   en: {
     "dicTemaMain.title": "Thematic websites",
     "dicTemaMain.description":
-      "Thematic websites are managed by public bodies or ministries responsible for a specific area of ​​expertise, but not listed in the PA Index. {{break}} They provide information, services and specific resources quickly and efficiently that benefit citizens, businesses and other interested parties.",
+      "Thematic websites are managed by public bodies or ministries responsible for a specific area of expertise, but not listed in the PA Index. {{break}} They provide information, services and specific resources quickly and efficiently that benefit citizens, businesses and other interested parties.",
     "dicTemaMain.cardOneTitle":
       "Statements published for thematic websites in {{anno}}",
   },

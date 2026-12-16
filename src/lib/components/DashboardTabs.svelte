@@ -27,7 +27,7 @@
             ><img
               class="d-inline-block align-bottom"
               src="/logo/Agid_LogoMonogramma_Pos_rgb.svg"
-              alt="Logo di Monitoraggio Accessibiità"
+              alt={$t("layout.logoAlt")}
               height="40"
             /></a
           >
@@ -57,7 +57,7 @@
                   selectedPage == "/monitoraggio-approfondito"}
               >
                 <span>{$t("header.tabMonitoraggio")}</span>
-                <svg class="icon icon-sm ms-2" aria-label="espandi">
+                <svg class="icon icon-sm ms-2" aria-label={$t("layout.espandi")}>
                   <use
                     href="/bootstrap-italia/dist/svg/sprites.svg#it-expand"
                   />
@@ -108,7 +108,7 @@
                   selectedPage == "/errori-approfondito"}
               >
                 <span>{$t("header.tabErrori")}</span>
-                <svg class="icon icon-sm ms-2" aria-label="espandi">
+                <svg class="icon icon-sm ms-2" aria-label={$t("layout.espandi")}>
                   <use
                     href="/bootstrap-italia/dist/svg/sprites.svg#it-expand"
                   />
@@ -158,7 +158,7 @@
                   selectedPage == "/dichiarazione/app"}
               >
                 <span>{$t("header.tabDichiarazioni")}</span>
-                <svg class="icon icon-sm ms-2" aria-label="espandi">
+                <svg class="icon icon-sm ms-2" aria-label={$t("layout.espandi")}>
                   <use
                     href="/bootstrap-italia/dist/svg/sprites.svg#it-expand"
                   />
@@ -225,7 +225,7 @@
                   selectedPage == "/opendata"}
               >
                 <span>{$t("header.tabProgetto")}</span>
-                <svg class="icon icon-sm ms-2" aria-label="espandi">
+                <svg class="icon icon-sm ms-2" aria-label={$t("layout.espandi")}>
                   <use
                     href="/bootstrap-italia/dist/svg/sprites.svg#it-expand"
                   />
