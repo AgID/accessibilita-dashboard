@@ -1,0 +1,67 @@
+{
+  "profile": "tabular-data-package",
+  "name": "monitoraggio-semplificato-annuale",
+  "title": "Monitoraggio semplificato",
+  "description": "Il dataset contiene gli esiti del monitoraggio semplificato dell'accessibilità che AgID svolge ogni anno su un campione di siti web delle pubbliche amministrazioni, come previsto dalla Decisione di esecuzione (UE) 2018/1524. Una riga per ogni sito monitorato, con l'esito della verifica automatica di ciascun requisito della norma UNI CEI EN 301549 sulle pagine web e sui documenti PDF del sito. L'ente è indicato con il codice IPA. Ogni distribuzione contiene un anno di monitoraggio e indica la versione della norma a cui si riferiscono i requisiti.",
+  "version": "1.0.0",
+  "created": "2026-12-18T00:00:00Z",
+  "homepage": "https://monitoraggio.accessibilita.agid.gov.it/opendata/",
+  "keywords": [
+    "accessibilità",
+    "monitoraggio",
+    "siti web",
+    "WCAG",
+    "EN 301 549",
+    "pubbliche amministrazioni"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribuzione 4.0 Internazionale"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Agenzia per l'Italia Digitale",
+      "path": "https://www.agid.gov.it/",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "axe-core",
+      "path": "https://github.com/dequelabs/axe-core"
+    },
+    {
+      "title": "MAUVE++",
+      "path": "https://mauve.isti.cnr.it/"
+    },
+    {
+      "title": "veraPDF",
+      "path": "https://verapdf.org/"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "monitoraggio-semplificato-2025",
+      "path": "monitoraggio-semplificato-2025.csv",
+      "title": "Monitoraggio semplificato - anno 2025",
+      "description": "Esiti del monitoraggio semplificato dell'anno 2025. Requisiti della norma UNI CEI EN 301549:2021 (WCAG 2.1). Estrazione del 18/12/2026.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 619383,
+      "hash": "sha256:1dc50ee718a2d09599a175fa1ad7d09d756e1f7cb18ca0aed58c4544953a0887",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": "monitoraggio-semplificato-schema-en301549-2021.json"
+    }
+  ]
+}

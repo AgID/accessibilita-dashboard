@@ -1,0 +1,1446 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "title": "Monitoraggio semplificato dell'accessibilità",
+  "description": "Struttura dei dataset annuali del monitoraggio semplificato dell'accessibilità dei siti web delle pubbliche amministrazioni, previsto dalla Decisione di esecuzione (UE) 2018/1524. Ogni dataset contiene un anno di monitoraggio: una riga per ogni sito monitorato. I siti del campione che non è stato possibile monitorare non compaiono. Le righe non sono direttamente confrontabili fra loro: il numero di pagine valutate varia molto da un sito all'altro, e così quello dei documenti PDF, quindi gli esiti di siti diversi si riferiscono a porzioni di sito di ampiezza diversa. Le colonne di esito corrispondono ai requisiti della norma UNI CEI EN 301549:2021: capitolo 9 per le pagine web (criteri WCAG 2.1 di livello A e AA) e capitolo 10 per i documenti non web, valutati sui PDF. La verifica è automatica e copre solo una parte dei requisiti: i requisiti verificati in un anno sono quelli con esito diverso da «NV». Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno. Vale per tutte le annualità che si riferiscono alla norma UNI CEI EN 301549:2021: una nuova versione della norma avrà uno schema distinto.",
+  "primaryKey": [
+    "codice_ipa_ente",
+    "indirizzo_sito"
+  ],
+  "missingValues": [
+    ""
+  ],
+  "fields": [
+    {
+      "name": "codice_ipa_ente",
+      "title": "Codice IPA dell'ente",
+      "type": "string",
+      "description": "Codice dell'ente nell'Indice dei domicili digitali della pubblica amministrazione (IPA). È la chiave per unire denominazione, tipologia, territorio e gli altri dati dell'ente, che si ottengono da IPA.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "indirizzo_sito",
+      "title": "Sito monitorato",
+      "type": "string",
+      "description": "Dominio del sito web monitorato, senza schema (https://). Un ente può avere più siti monitorati. Gli indirizzi provengono da fonti compilate direttamente dagli enti, come l'Indice dei domicili digitali della pubblica amministrazione (IPA). Non c'è garanzia che un dominio resti nel tempo di proprietà dello stesso ente: lo stesso indirizzo, in anni diversi, può appartenere a enti diversi.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "num_pagine_valutate",
+      "title": "Pagine valutate",
+      "type": "integer",
+      "description": "Numero di pagine del sito analizzate. Descrive l'ampiezza della rilevazione, non il numero di pagine del sito. Varia molto da un sito all'altro e, fra un anno e l'altro, anche per l'evoluzione degli strumenti usati per la scansione dei siti: i valori di anni diversi non sono direttamente confrontabili.",
+      "constraints": {
+        "required": true,
+        "minimum": 1
+      }
+    },
+    {
+      "name": "num_pdf_valutati",
+      "title": "Documenti PDF valutati",
+      "type": "integer",
+      "description": "Numero di documenti PDF del sito analizzati, scelti fra quelli collegati alle pagine valutate. È un campione limitato, non il numero di PDF pubblicati dal sito. Se vale 0, le colonne dei documenti non web sono vuote.",
+      "constraints": {
+        "required": true,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "esito_9_1_1_1",
+      "title": "9.1.1.1 Contenuti non testuali (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.1.1 «Contenuti non testuali» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_2_1",
+      "title": "9.1.2.1 Solo audio e solo video (preregistrati) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.2.1 «Solo audio e solo video (preregistrati)» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_2_2",
+      "title": "9.1.2.2 Sottotitoli (preregistrati) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.2.2 «Sottotitoli (preregistrati)» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_2_3",
+      "title": "9.1.2.3 Audiodescrizione o tipo di media alternativo (preregistrato) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.2.3 «Audiodescrizione o tipo di media alternativo (preregistrato)» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_2_4",
+      "title": "9.1.2.4 Sottotitoli (in tempo reale) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.2.4 «Sottotitoli (in tempo reale)» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_2_5",
+      "title": "9.1.2.5 Audiodescrizione (preregistrata) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.2.5 «Audiodescrizione (preregistrata)» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_3_1",
+      "title": "9.1.3.1 Informazioni e correlazioni (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.3.1 «Informazioni e correlazioni» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_3_2",
+      "title": "9.1.3.2 Sequenza significativa (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.3.2 «Sequenza significativa» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_3_3",
+      "title": "9.1.3.3 Caratteristiche sensoriali (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.3.3 «Caratteristiche sensoriali» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_3_4",
+      "title": "9.1.3.4 Orientamento (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.3.4 «Orientamento» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_3_5",
+      "title": "9.1.3.5 Identificare lo scopo degli input (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.3.5 «Identificare lo scopo degli input» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_1",
+      "title": "9.1.4.1 Uso del colore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.1 «Uso del colore» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_2",
+      "title": "9.1.4.2 Controllo del sonoro (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.2 «Controllo del sonoro» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_3",
+      "title": "9.1.4.3 Contrasto minimo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.3 «Contrasto minimo» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_4",
+      "title": "9.1.4.4 Ridimensionamento del testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.4 «Ridimensionamento del testo» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_5",
+      "title": "9.1.4.5 Immagini di testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.5 «Immagini di testo» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_10",
+      "title": "9.1.4.10 Ricalcolo del flusso (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.10 «Ricalcolo del flusso» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_11",
+      "title": "9.1.4.11 Contrasto in contenuti non testuali (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.11 «Contrasto in contenuti non testuali» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_12",
+      "title": "9.1.4.12 Spaziatura del testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.12 «Spaziatura del testo» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_1_4_13",
+      "title": "9.1.4.13 Contenuto con Hover o Focus (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.1.4.13 «Contenuto con Hover o Focus» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_1_1",
+      "title": "9.2.1.1 Tastiera (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.1.1 «Tastiera» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_1_2",
+      "title": "9.2.1.2 Nessun impedimento all'uso della tastiera (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.1.2 «Nessun impedimento all'uso della tastiera» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_1_4",
+      "title": "9.2.1.4 Tasti di scelta rapida (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.1.4 «Tasti di scelta rapida» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_2_1",
+      "title": "9.2.2.1 Regolazione tempi di esecuzione (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.2.1 «Regolazione tempi di esecuzione» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_2_2",
+      "title": "9.2.2.2 Pausa, Stop, Nascondi (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.2.2 «Pausa, Stop, Nascondi» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_3_1",
+      "title": "9.2.3.1 Tre lampeggiamenti o inferiore alla soglia (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.3.1 «Tre lampeggiamenti o inferiore alla soglia» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_1",
+      "title": "9.2.4.1 Salto di blocchi (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.1 «Salto di blocchi» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_2",
+      "title": "9.2.4.2 Titolazione della pagina (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.2 «Titolazione della pagina» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_3",
+      "title": "9.2.4.3 Ordine del focus (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.3 «Ordine del focus» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_4",
+      "title": "9.2.4.4 Scopo del collegamento (nel contesto) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.4 «Scopo del collegamento (nel contesto)» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_5",
+      "title": "9.2.4.5 Differenti modalità (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.5 «Differenti modalità» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_6",
+      "title": "9.2.4.6 Intestazioni ed etichette (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.6 «Intestazioni ed etichette» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_4_7",
+      "title": "9.2.4.7 Focus visibile (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.4.7 «Focus visibile» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_5_1",
+      "title": "9.2.5.1 Movimenti del puntatore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.5.1 «Movimenti del puntatore» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_5_2",
+      "title": "9.2.5.2 Cancellazione delle azioni del puntatore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.5.2 «Cancellazione delle azioni del puntatore» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_5_3",
+      "title": "9.2.5.3 Etichetta nel nome (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.5.3 «Etichetta nel nome» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_2_5_4",
+      "title": "9.2.5.4 Azionamento da movimento (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.2.5.4 «Azionamento da movimento» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_1_1",
+      "title": "9.3.1.1 Lingua della pagina (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.1.1 «Lingua della pagina» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_1_2",
+      "title": "9.3.1.2 Parti in lingua (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.1.2 «Parti in lingua» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_2_1",
+      "title": "9.3.2.1 Al focus (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.2.1 «Al focus» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_2_2",
+      "title": "9.3.2.2 All’input (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.2.2 «All’input» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_2_3",
+      "title": "9.3.2.3 Navigazione coerente (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.2.3 «Navigazione coerente» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_2_4",
+      "title": "9.3.2.4 Identificazione coerente (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.2.4 «Identificazione coerente» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_3_1",
+      "title": "9.3.3.1 Identificazione di errori (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.3.1 «Identificazione di errori» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_3_2",
+      "title": "9.3.3.2 Etichette o istruzioni (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.3.2 «Etichette o istruzioni» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_3_3",
+      "title": "9.3.3.3 Suggerimenti per gli errori (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.3.3 «Suggerimenti per gli errori» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_3_3_4",
+      "title": "9.3.3.4 Prevenzione degli errori (legali, finanziari, dati) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.3.3.4 «Prevenzione degli errori (legali, finanziari, dati)» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_4_1_1",
+      "title": "9.4.1.1 Analisi sintattica (parsing) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.4.1.1 «Analisi sintattica (parsing)» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_4_1_2",
+      "title": "9.4.1.2 Nome, ruolo, valore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.4.1.2 «Nome, ruolo, valore» (livello A) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_9_4_1_3",
+      "title": "9.4.1.3 Messaggi di stato (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 9.4.1.3 «Messaggi di stato» (livello AA) sulle pagine web valutate. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_1_1",
+      "title": "10.1.1.1 Contenuto non testuale (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.1.1 «Contenuto non testuale» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_2_1",
+      "title": "10.1.2.1 Solo audio e solo video (preregistrato) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.2.1 «Solo audio e solo video (preregistrato)» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_2_2",
+      "title": "10.1.2.2 Didascalie (preregistrate) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.2.2 «Didascalie (preregistrate)» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_2_3",
+      "title": "10.1.2.3 Audiodescrizione o tipo di media alternativo (preregistrato) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.2.3 «Audiodescrizione o tipo di media alternativo (preregistrato)» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_2_4",
+      "title": "10.1.2.4 Didascalie (in tempo reale) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.2.4 «Didascalie (in tempo reale)» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_2_5",
+      "title": "10.1.2.5 Audiodescrizione (preregistrata) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.2.5 «Audiodescrizione (preregistrata)» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_3_1",
+      "title": "10.1.3.1 Informazioni e correlazioni (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.3.1 «Informazioni e correlazioni» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_3_2",
+      "title": "10.1.3.2 Sequenza significativa (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.3.2 «Sequenza significativa» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_3_3",
+      "title": "10.1.3.3 Caratteristiche sensoriali (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.3.3 «Caratteristiche sensoriali» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_3_4",
+      "title": "10.1.3.4 Orientamento (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.3.4 «Orientamento» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_3_5",
+      "title": "10.1.3.5 Identificare lo scopo degli input (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.3.5 «Identificare lo scopo degli input» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_1",
+      "title": "10.1.4.1 Uso del colore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.1 «Uso del colore» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_2",
+      "title": "10.1.4.2 Controllo del sonoro (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.2 «Controllo del sonoro» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_3",
+      "title": "10.1.4.3 Contrasto (minimo) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.3 «Contrasto (minimo)» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_4",
+      "title": "10.1.4.4 Ridimensionamento del testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.4 «Ridimensionamento del testo» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_5",
+      "title": "10.1.4.5 Immagini di testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.5 «Immagini di testo» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_10",
+      "title": "10.1.4.10 Ricalcolo del flusso (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.10 «Ricalcolo del flusso» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_11",
+      "title": "10.1.4.11 Contrasto in contenuti non testuali (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.11 «Contrasto in contenuti non testuali» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_12",
+      "title": "10.1.4.12 Spaziatura del testo (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.12 «Spaziatura del testo» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_1_4_13",
+      "title": "10.1.4.13 Contenuto con Hover o Focus (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.1.4.13 «Contenuto con Hover o Focus» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_1_1",
+      "title": "10.2.1.1 Tastiera (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.1.1 «Tastiera» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_1_2",
+      "title": "10.2.1.2 Nessun impedimento all'uso della tastiera (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.1.2 «Nessun impedimento all'uso della tastiera» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_1_4",
+      "title": "10.2.1.4 Tasti di scelta rapida (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.1.4 «Tasti di scelta rapida» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_2_1",
+      "title": "10.2.2.1 Regolazione tempi di esecuzione (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.2.1 «Regolazione tempi di esecuzione» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_2_2",
+      "title": "10.2.2.2 Pausa, stop, nascondi (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.2.2 «Pausa, stop, nascondi» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_3_1",
+      "title": "10.2.3.1 Tre lampeggiamenti o inferiore alla soglia (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.3.1 «Tre lampeggiamenti o inferiore alla soglia» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_4_2",
+      "title": "10.2.4.2 Titolazione del documento (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.4.2 «Titolazione del documento» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_4_3",
+      "title": "10.2.4.3 Ordine del focus (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.4.3 «Ordine del focus» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_4_4",
+      "title": "10.2.4.4 Scopo del collegamento (nel contesto) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.4.4 «Scopo del collegamento (nel contesto)» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_4_6",
+      "title": "10.2.4.6 Intestazioni ed etichette (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.4.6 «Intestazioni ed etichette» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_4_7",
+      "title": "10.2.4.7 Focus visibile (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.4.7 «Focus visibile» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_5_1",
+      "title": "10.2.5.1 Movimenti del puntatore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.5.1 «Movimenti del puntatore» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_5_2",
+      "title": "10.2.5.2 Cancellazione delle azioni del puntatore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.5.2 «Cancellazione delle azioni del puntatore» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_5_3",
+      "title": "10.2.5.3 Etichette nel nome (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.5.3 «Etichette nel nome» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_2_5_4",
+      "title": "10.2.5.4 Azionamento da movimento (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.2.5.4 «Azionamento da movimento» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_1_1",
+      "title": "10.3.1.1 Lingua del documento (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.1.1 «Lingua del documento» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_1_2",
+      "title": "10.3.1.2 Parti in lingua (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.1.2 «Parti in lingua» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_2_1",
+      "title": "10.3.2.1 Al focus (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.2.1 «Al focus» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_2_2",
+      "title": "10.3.2.2 All’input (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.2.2 «All’input» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_3_1",
+      "title": "10.3.3.1 Identificazione di errori (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.3.1 «Identificazione di errori» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_3_2",
+      "title": "10.3.3.2 Etichette o istruzioni (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.3.2 «Etichette o istruzioni» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_3_3",
+      "title": "10.3.3.3 Suggerimenti per gli errori (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.3.3 «Suggerimenti per gli errori» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_3_3_4",
+      "title": "10.3.3.4 Prevenzione degli errori (legali, finanziari, dati) (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.3.3.4 «Prevenzione degli errori (legali, finanziari, dati)» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_4_1_1",
+      "title": "10.4.1.1 Analisi sintattica (parsing) (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.4.1.1 «Analisi sintattica (parsing)» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_4_1_2",
+      "title": "10.4.1.2 Nome, ruolo, valore (livello A)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.4.1.2 «Nome, ruolo, valore» (livello A) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    },
+    {
+      "name": "esito_10_4_1_3",
+      "title": "10.4.1.3 Messaggi di stato (livello AA)",
+      "type": "string",
+      "description": "Esito della verifica automatica del requisito 10.4.1.3 «Messaggi di stato» (livello AA) sui documenti PDF valutati. Vuoto se non sono stati valutati PDF. Valori: «NO» almeno un controllo automatico non superato; «SI» nessun controllo non superato e almeno uno superato, che non dimostra la conformità; «ND» requisito verificato ma nessun controllo superato né non superato, perché gli elementi sono assenti o non decidibili in automatico; «NV» requisito non verificato dallo strumento usato nell'anno.",
+      "constraints": {
+        "enum": [
+          "SI",
+          "NO",
+          "ND",
+          "NV"
+        ]
+      }
+    }
+  ]
+}
