@@ -3,6 +3,8 @@
   "name": "dichiarazioni-accessibilita",
   "title": "Dichiarazioni di accessibilità",
   "description": "Il dataset contiene le dichiarazioni di accessibilità pubblicate dalle pubbliche amministrazioni sulla piattaforma di AgID (form.agid.gov.it), una riga per ogni pubblicazione. Per ogni dichiarazione riporta il sito web o l'app a cui si riferisce, lo stato di conformità, il metodo di valutazione, la versione WCAG, i contenuti non accessibili con le motivazioni, il meccanismo di feedback e le altre informazioni del modulo, come inserite dall'ente. L'ente è indicato con il codice IPA. Ogni distribuzione contiene le dichiarazioni pubblicate in un anno, dal 24 settembre al 23 settembre successivo, data entro cui le dichiarazioni vanno pubblicate.",
+  "version": "1.0.0",
+  "created": "2026-12-15T00:00:00Z",
   "homepage": "https://monitoraggio.accessibilita.agid.gov.it/opendata/",
   "keywords": [
     "accessibilità",
@@ -24,6 +26,12 @@
       "title": "Agenzia per l'Italia Digitale",
       "path": "https://www.agid.gov.it/",
       "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Piattaforma per le dichiarazioni di accessibilità di AgID",
+      "path": "https://form.agid.gov.it/"
     }
   ],
   "resources": [

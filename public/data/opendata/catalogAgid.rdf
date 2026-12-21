@@ -715,7 +715,7 @@
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
-    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2192</dcat:byteSize>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2402</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</dct:modified>
     <dct:conformsTo>
       <dcatapit:Standard rdf:about="https://specs.frictionlessdata.io/tabular-data-package/">
