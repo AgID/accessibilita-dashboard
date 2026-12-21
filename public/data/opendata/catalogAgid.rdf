@@ -22,13 +22,14 @@
     <foaf:homepage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
     <dcat:themeTaxonomy rdf:resource="http://publications.europa.eu/resource/authority/data-theme"/>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-30</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</dct:modified>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:modified>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/elenco-open-data-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/obiettivi-di-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-di-accessibilita"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/dichiarazioni-accessibilita"/>
+    <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale"/>
     <dcat:dataset rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/gli-errori-di-accessibilita-identificabili-automaticamente"/>
   </dcatapit:Catalog>
 
@@ -705,8 +706,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="it">Dichiarazioni di accessibilità - descrittore Data Package (JSON)</dct:title>
     <dct:title xml:lang="en">Accessibility statements - Data Package descriptor (JSON)</dct:title>
-    <dct:description xml:lang="it">Descrittore Frictionless Data Package del dataset. Non contiene dichiarazioni: elenca i file annuali con periodo, dimensione, hash SHA-256 e formato, e per ciascuno rimanda allo schema dei dati (dichiarazioni-accessibilita-schema.json). Serve a validare e caricare i file con gli strumenti Frictionless.</dct:description>
-    <dct:description xml:lang="en">Frictionless Data Package descriptor of the dataset. It contains no statements: it lists the yearly files with period, size, SHA-256 hash and format, and links each one to the data schema (dichiarazioni-accessibilita-schema.json). It is used to validate and load the files with Frictionless tools.</dct:description>
+    <dct:description xml:lang="it">Descrittore Frictionless Data Package del dataset. Non contiene dati: elenca i file annuali con periodo, dimensione, hash SHA-256 e formato, e per ciascuno rimanda allo schema dei dati (dichiarazioni-accessibilita-schema.json). Serve a validare e caricare i file con gli strumenti Frictionless.</dct:description>
+    <dct:description xml:lang="en">Frictionless Data Package descriptor of the dataset. It contains no data: it lists the yearly files with period, size, SHA-256 hash and format, and links each one to the data schema (dichiarazioni-accessibilita-schema.json). It is used to validate and load the files with Frictionless tools.</dct:description>
     <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni-accessibilita-datapackage.json"/>
     <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/dichiarazioni-accessibilita-datapackage.json"/>
     <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
@@ -714,8 +715,101 @@
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
     <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
-    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2192</dcat:byteSize>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2402</dcat:byteSize>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</dct:modified>
+    <dct:conformsTo>
+      <dcatapit:Standard rdf:about="https://specs.frictionlessdata.io/tabular-data-package/">
+        <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>
+        <dct:identifier>https://specs.frictionlessdata.io/tabular-data-package/</dct:identifier>
+        <dct:title xml:lang="it">Frictionless Tabular Data Package, versione 1</dct:title>
+        <dct:title xml:lang="en">Frictionless Tabular Data Package, version 1</dct:title>
+      </dcatapit:Standard>
+    </dct:conformsTo>
+  </dcatapit:Distribution>
+
+  <!-- Dataset: Monitoraggio semplificato -->
+  <dcatapit:Dataset rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dct:identifier>agid:monitoraggio-semplificato-annuale</dct:identifier>
+    <dct:title xml:lang="it">Monitoraggio semplificato</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring</dct:title>
+    <dct:description xml:lang="it">Il dataset contiene gli esiti del monitoraggio semplificato dell'accessibilità che AgID svolge ogni anno su un campione di siti web delle pubbliche amministrazioni, come previsto dalla Decisione di esecuzione (UE) 2018/1524. Una riga per ogni sito monitorato, con l'esito della verifica automatica di ciascun requisito della norma UNI CEI EN 301549 sulle pagine web e sui documenti PDF del sito. L'ente è indicato con il codice IPA. Ogni distribuzione contiene un anno di monitoraggio e indica la versione della norma a cui si riferiscono i requisiti.</dct:description>
+    <dct:description xml:lang="en">The dataset contains the results of the simplified accessibility monitoring that AgID carries out every year on a sample of public administration websites, as required by Commission Implementing Decision (EU) 2018/1524. One row per monitored website, with the result of the automated check of each requirement of the UNI CEI EN 301549 standard on the web pages and PDF documents of the website. The administration is identified by its IPA code. Each distribution contains one year of monitoring and states the version of the standard the requirements refer to.</dct:description>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dct:subject rdf:resource="http://eurovoc.europa.eu/100169"/>
+    <dct:publisher rdf:resource="https://www.agid.gov.it/"/>
+    <dct:rightsHolder rdf:resource="https://www.agid.gov.it/"/>
+    <dcat:contactPoint rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata#punto-di-contatto"/>
+    <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/ANNUAL"/>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/country/ITA"/>
+    <dct:temporal>
+      <dct:PeriodOfTime>
+        <dcatapit:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dcatapit:startDate>
+        <dcatapit:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-31</dcatapit:endDate>
+        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-01</dcat:startDate>
+        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-31</dcat:endDate>
+      </dct:PeriodOfTime>
+    </dct:temporal>
+    <dcat:landingPage rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:modified>
+    <dct:conformsTo>
+      <dcatapit:Standard rdf:about="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-schema-en301549-2021.json">
+        <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>
+        <dct:identifier>https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-schema-en301549-2021.json</dct:identifier>
+        <dct:title xml:lang="it">Schema dei dati del monitoraggio semplificato, requisiti UNI CEI EN 301549:2021 (Table Schema)</dct:title>
+        <dct:title xml:lang="en">Data schema of the simplified monitoring, UNI CEI EN 301549:2021 requirements (Table Schema)</dct:title>
+      </dcatapit:Standard>
+    </dct:conformsTo>
+    <dcat:keyword xml:lang="it">accessibilità</dcat:keyword>
+    <dcat:keyword xml:lang="it">monitoraggio</dcat:keyword>
+    <dcat:keyword xml:lang="it">siti web</dcat:keyword>
+    <dcat:keyword xml:lang="it">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="it">EN 301 549</dcat:keyword>
+    <dcat:keyword xml:lang="it">pubbliche amministrazioni</dcat:keyword>
+    <dcat:keyword xml:lang="en">accessibility</dcat:keyword>
+    <dcat:keyword xml:lang="en">monitoring</dcat:keyword>
+    <dcat:keyword xml:lang="en">websites</dcat:keyword>
+    <dcat:keyword xml:lang="en">WCAG</dcat:keyword>
+    <dcat:keyword xml:lang="en">EN 301 549</dcat:keyword>
+    <dcat:keyword xml:lang="en">public administrations</dcat:keyword>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale/2025-csv"/>
+    <dcat:distribution rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale/datapackage"/>
+  </dcatapit:Dataset>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale/2025-csv">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - anno 2025 (CSV)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - year 2025 (CSV)</dct:title>
+    <dct:description xml:lang="it">Esiti del monitoraggio semplificato dell'anno 2025. Requisiti della norma UNI CEI EN 301549:2021 (WCAG 2.1). File in formato CSV, intestazioni e valori in italiano.</dct:description>
+    <dct:description xml:lang="en">Results of the simplified monitoring of 2025. Requirements of the UNI CEI EN 301549:2021 (WCAG 2.1) standard. CSV file, headers and values in Italian.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-2025.csv"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-2025.csv"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/CSV"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/csv"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">619383</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:modified>
+    <dct:conformsTo rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-schema-en301549-2021.json"/>
+  </dcatapit:Distribution>
+  <dcatapit:Distribution rdf:about="https://monitoraggio.accessibilita.agid.gov.it/opendata/monitoraggio-semplificato-annuale/datapackage">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="it">Monitoraggio semplificato - descrittore Data Package (JSON)</dct:title>
+    <dct:title xml:lang="en">Simplified monitoring - Data Package descriptor (JSON)</dct:title>
+    <dct:description xml:lang="it">Descrittore Frictionless Data Package del dataset. Non contiene dati: elenca i file annuali con periodo, dimensione, hash SHA-256 e formato, e per ciascuno rimanda allo schema dei dati (monitoraggio-semplificato-schema-en301549-2021.json). Serve a validare e caricare i file con gli strumenti Frictionless.</dct:description>
+    <dct:description xml:lang="en">Frictionless Data Package descriptor of the dataset. It contains no data: it lists the yearly files with period, size, SHA-256 hash and format, and links each one to the data schema (monitoraggio-semplificato-schema-en301549-2021.json). It is used to validate and load the files with Frictionless tools.</dct:description>
+    <dcat:accessURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-datapackage.json"/>
+    <dcat:downloadURL rdf:resource="https://monitoraggio.accessibilita.agid.gov.it/data/opendata/monitoraggio-semplificato-datapackage.json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2409</dcat:byteSize>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:modified>
     <dct:conformsTo>
       <dcatapit:Standard rdf:about="https://specs.frictionlessdata.io/tabular-data-package/">
         <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>

@@ -17,6 +17,23 @@
     "datapackage": "dichiarazioni-accessibilita-datapackage"
   },
   {
+    "id": "monitoraggio-semplificato-annuale",
+    "tabella": "generale",
+    "nome_en": "Simplified monitoring",
+    "nome_it": "Monitoraggio semplificato",
+    "periodo_en": "Year 2025",
+    "periodo_it": "Anno 2025",
+    "descrizione_en": "The dataset contains the results of the simplified accessibility monitoring of 2025 on a sample of public administration websites, as required by Commission Implementing Decision (EU) 2018/1524. One row per monitored website, with the result of the automated check of each requirement of the UNI CEI EN 301549:2021 standard on the web pages and PDF documents of the website. The administration is identified by its IPA code.",
+    "descrizione_it": "Il dataset contiene gli esiti del monitoraggio semplificato dell'accessibilità dell'anno 2025 su un campione di siti web delle pubbliche amministrazioni, come previsto dalla Decisione di esecuzione (UE) 2018/1524. Una riga per ogni sito monitorato, con l'esito della verifica automatica di ciascun requisito della norma UNI CEI EN 301549:2021 sulle pagine web e sui documenti PDF del sito. L'ente è indicato con il codice IPA.",
+    "file_it": "monitoraggio-semplificato-2025",
+    "file_en": "monitoraggio-semplificato-2025",
+    "download_it": "monitoraggio-semplificato-2025",
+    "download_en": "monitoraggio-semplificato-2025",
+    "formati": ["csv"],
+    "schema": "monitoraggio-semplificato-schema-en301549-2021",
+    "datapackage": "monitoraggio-semplificato-datapackage"
+  },
+  {
     "id": "dichiarazioni-di-accessibilita",
     "tabella": "generale",
     "nome_en": "Accessibility statements (territorial aggregation)",
